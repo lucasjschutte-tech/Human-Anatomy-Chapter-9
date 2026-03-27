@@ -1,0 +1,1205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 9 — The Nervous System · Comprehensive Study Guide</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0c12;--surface:#11141d;--card:#161a26;--card2:#1a1f2e;--border:#222738;--border2:#2d3448;--accent:#4fc3f7;--accent2:#a78bfa;--accent3:#34d399;--accent4:#fb923c;--accent5:#f472b6;--accent6:#facc15;--text:#e2e8f0;--muted:#4a5568;--dim:#94a3b8;--danger:#f87171;--success:#34d399;--warning:#fbbf24;}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;font-size:14.5px;line-height:1.65;min-height:100vh;}
+
+/* HEADER */
+.header{background:linear-gradient(135deg,#080b12 0%,#151b2d 40%,#0e1218 100%);border-bottom:1px solid var(--border);padding:30px 40px 26px;position:relative;overflow:hidden;}
+.header::before{content:'';position:absolute;top:-100px;right:-60px;width:400px;height:400px;background:radial-gradient(circle,rgba(79,195,247,.07) 0%,transparent 65%);pointer-events:none;}
+.header::after{content:'';position:absolute;bottom:-80px;left:15%;width:300px;height:300px;background:radial-gradient(circle,rgba(167,139,250,.05) 0%,transparent 65%);pointer-events:none;}
+.header-meta{font-family:'DM Mono',monospace;font-size:10.5px;color:var(--accent);letter-spacing:.18em;text-transform:uppercase;margin-bottom:7px;opacity:.85;}
+.header h1{font-family:'DM Serif Display',serif;font-size:clamp(26px,4vw,42px);font-weight:400;line-height:1.15;color:var(--text);margin-bottom:8px;}
+.header h1 span{color:var(--accent);font-style:italic;}
+.header-sub{color:var(--dim);font-size:13px;}
+.header-badges{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap;}
+.hbadge{font-size:11px;padding:3px 10px;border-radius:20px;font-family:'DM Mono',monospace;letter-spacing:.05em;}
+.hbadge-blue{background:rgba(79,195,247,.12);color:var(--accent);border:1px solid rgba(79,195,247,.2);}
+.hbadge-purple{background:rgba(167,139,250,.12);color:var(--accent2);border:1px solid rgba(167,139,250,.2);}
+.hbadge-green{background:rgba(52,211,153,.12);color:var(--accent3);border:1px solid rgba(52,211,153,.2);}
+
+/* NAV */
+.nav-tabs{display:flex;gap:2px;padding:0 40px;background:var(--surface);border-bottom:1px solid var(--border);overflow-x:auto;scrollbar-width:none;}
+.nav-tabs::-webkit-scrollbar{display:none;}
+.tab-btn{background:none;border:none;color:var(--muted);font-family:'Inter',sans-serif;font-size:12.5px;font-weight:500;padding:11px 16px 13px;cursor:pointer;border-bottom:2px solid transparent;white-space:nowrap;transition:color .2s,border-color .2s;}
+.tab-btn:hover{color:var(--dim);}
+.tab-btn.active{color:var(--accent);border-bottom-color:var(--accent);}
+
+/* CONTENT */
+.content{max-width:1120px;margin:0 auto;padding:28px 40px;}
+.panel{display:none;}
+.panel.active{display:block;}
+
+/* TYPOGRAPHY */
+.section-label{font-family:'DM Mono',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);margin-bottom:5px;opacity:.8;}
+.section-title{font-family:'DM Serif Display',serif;font-size:24px;font-weight:400;margin-bottom:18px;color:var(--text);}
+.sub-title{font-family:'DM Serif Display',serif;font-size:18px;color:var(--text);margin:22px 0 10px;}
+
+/* CARDS */
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px 22px;margin-bottom:14px;transition:border-color .2s;}
+.card:hover{border-color:var(--border2);}
+.card-title{font-weight:600;font-size:13.5px;color:var(--accent);margin-bottom:8px;display:flex;align-items:center;gap:8px;}
+.card p{color:var(--dim);font-size:13.5px;line-height:1.7;}
+.card ul{color:var(--dim);font-size:13.5px;padding-left:18px;}
+.card ul li{margin-bottom:5px;line-height:1.65;}
+.card ul li strong{color:var(--text);}
+
+/* GRIDS */
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+@media(max-width:750px){.grid-2,.grid-3{grid-template-columns:1fr;}}
+
+/* STAT ROW */
+.stat-row{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:24px;}
+@media(max-width:900px){.stat-row{grid-template-columns:repeat(3,1fr);}}
+.stat-card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:16px 18px;text-align:center;}
+.stat-num{font-family:'DM Serif Display',serif;font-size:28px;line-height:1;margin-bottom:4px;}
+.stat-lbl{font-size:11px;color:var(--muted);}
+
+/* CONCEPT ACCORDION */
+.concept-group{margin-bottom:10px;}
+.concept-header{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:15px 18px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;transition:border-color .2s,background .2s;user-select:none;}
+.concept-header:hover{border-color:var(--border2);background:#1c2030;}
+.concept-header.open{border-radius:10px 10px 0 0;border-bottom-color:transparent;background:#181d2d;border-color:var(--accent2);}
+.concept-header-left{display:flex;align-items:center;gap:12px;}
+.concept-num{font-family:'DM Mono',monospace;font-size:10px;color:var(--accent2);background:rgba(167,139,250,.1);padding:3px 8px;border-radius:4px;white-space:nowrap;}
+.concept-name{font-weight:600;font-size:13.5px;}
+.concept-arrow{color:var(--muted);transition:transform .2s;font-size:16px;}
+.concept-header.open .concept-arrow{transform:rotate(180deg);color:var(--accent2);}
+.concept-body{display:none;background:#13172200;border:1px solid var(--accent2);border-top:none;border-radius:0 0 10px 10px;padding:22px 26px;background:#131722;}
+.concept-body.open{display:block;}
+.concept-body p{color:var(--dim);font-size:13.5px;line-height:1.72;margin-bottom:10px;}
+.concept-body h4{color:var(--text);font-size:13px;font-weight:600;margin:16px 0 7px;letter-spacing:.02em;}
+.concept-body ul{color:var(--dim);font-size:13.5px;padding-left:20px;margin-bottom:10px;}
+.concept-body ul li{margin-bottom:6px;line-height:1.65;}
+.concept-body ul li strong{color:var(--text);}
+.concept-body ol{color:var(--dim);font-size:13.5px;padding-left:20px;margin-bottom:10px;}
+.concept-body ol li{margin-bottom:6px;line-height:1.65;}
+
+/* TABLES */
+.data-table{width:100%;border-collapse:collapse;font-size:13px;margin:10px 0 14px;}
+.data-table th{background:rgba(79,195,247,.09);color:var(--accent);font-weight:600;padding:9px 13px;text-align:left;font-size:11.5px;letter-spacing:.04em;border-bottom:1px solid var(--border2);}
+.data-table td{padding:8px 13px;border-bottom:1px solid var(--border);color:var(--dim);vertical-align:top;line-height:1.6;}
+.data-table tr:last-child td{border-bottom:none;}
+.data-table tr:hover td{background:rgba(255,255,255,.015);}
+.data-table td strong{color:var(--text);}
+
+/* HIGHLIGHT BOXES */
+.hbox{border-radius:6px;padding:11px 15px;margin:12px 0;font-size:13px;line-height:1.65;}
+.hbox-blue{background:rgba(79,195,247,.07);border-left:3px solid var(--accent);color:var(--dim);}
+.hbox-purple{background:rgba(167,139,250,.07);border-left:3px solid var(--accent2);color:var(--dim);}
+.hbox-green{background:rgba(52,211,153,.07);border-left:3px solid var(--accent3);color:var(--dim);}
+.hbox-orange{background:rgba(251,146,60,.07);border-left:3px solid var(--accent4);color:var(--dim);}
+.hbox-yellow{background:rgba(250,204,21,.07);border-left:3px solid var(--accent6);color:var(--dim);}
+.hbox strong{color:var(--text);}
+
+/* BADGES */
+.badge{display:inline-block;font-size:11px;padding:2px 8px;border-radius:20px;font-weight:500;}
+.b-blue{background:rgba(79,195,247,.15);color:var(--accent);}
+.b-purple{background:rgba(167,139,250,.15);color:var(--accent2);}
+.b-green{background:rgba(52,211,153,.15);color:var(--accent3);}
+.b-orange{background:rgba(251,146,60,.15);color:var(--accent4);}
+.b-pink{background:rgba(244,114,182,.15);color:var(--accent5);}
+.b-yellow{background:rgba(250,204,21,.15);color:var(--accent6);}
+
+/* QUIZ */
+.quiz-progress{display:flex;align-items:center;gap:14px;margin-bottom:20px;}
+.pb-wrap{flex:1;height:5px;background:var(--border);border-radius:10px;overflow:hidden;}
+.pb-fill{height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2));border-radius:10px;transition:width .4s ease;}
+.pb-text{font-family:'DM Mono',monospace;font-size:11.5px;color:var(--muted);white-space:nowrap;}
+.quiz-card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:26px 28px;min-height:320px;display:flex;flex-direction:column;}
+.q-cat{font-family:'DM Mono',monospace;font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--accent4);margin-bottom:9px;}
+.q-text{font-size:16px;font-weight:600;line-height:1.5;margin-bottom:24px;flex:1;}
+.q-opts{display:flex;flex-direction:column;gap:9px;}
+.q-opt{background:#1c2030;border:1px solid var(--border);border-radius:8px;padding:12px 16px;cursor:pointer;font-size:13.5px;color:var(--dim);text-align:left;transition:border-color .15s,background .15s,color .15s;}
+.q-opt:hover:not(:disabled){border-color:var(--accent);background:rgba(79,195,247,.06);color:var(--text);}
+.q-opt.correct{border-color:var(--success);background:rgba(52,211,153,.1);color:var(--success);font-weight:500;}
+.q-opt.wrong{border-color:var(--danger);background:rgba(248,113,113,.1);color:var(--danger);}
+.q-opt:disabled{cursor:default;}
+.q-fb{margin-top:18px;padding:13px 16px;border-radius:8px;font-size:13px;display:none;line-height:1.6;}
+.q-fb.show{display:block;}
+.q-fb.cfb{background:rgba(52,211,153,.08);border:1px solid rgba(52,211,153,.3);color:#6ee7b7;}
+.q-fb.wfb{background:rgba(248,113,113,.08);border:1px solid rgba(248,113,113,.3);color:#fca5a5;}
+.quiz-nav{display:flex;justify-content:space-between;align-items:center;margin-top:20px;}
+.btn{background:var(--accent);color:#080c14;border:none;border-radius:8px;padding:9px 20px;font-size:13px;font-weight:600;cursor:pointer;transition:opacity .15s;}
+.btn:hover{opacity:.88;}
+.btn:disabled{opacity:.3;cursor:default;}
+.btn-outline{background:none;border:1px solid var(--border);color:var(--dim);padding:9px 20px;border-radius:8px;font-size:13px;cursor:pointer;transition:border-color .15s,color .15s;}
+.btn-outline:hover{border-color:var(--accent);color:var(--accent);}
+.score-disp{font-family:'DM Mono',monospace;font-size:12px;color:var(--muted);}
+
+/* RESULTS */
+.results-screen{text-align:center;padding:36px;}
+.res-big{font-family:'DM Serif Display',serif;font-size:68px;line-height:1;margin:18px 0;}
+.res-grade{font-size:26px;font-weight:600;margin-bottom:6px;}
+.res-lbl{color:var(--muted);font-size:13px;margin-bottom:28px;}
+
+/* FLASHCARDS */
+.fc-wrap{perspective:1000px;margin-bottom:20px;}
+.fc-inner{position:relative;width:100%;min-height:210px;transform-style:preserve-3d;transition:transform .5s ease;cursor:pointer;}
+.fc-inner.flipped{transform:rotateY(180deg);}
+.fc-front,.fc-back{position:absolute;width:100%;min-height:210px;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:34px 30px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;}
+.fc-back{transform:rotateY(180deg);background:#131a28;border-color:var(--accent2);}
+.fc-hint{font-size:10.5px;color:var(--muted);letter-spacing:.1em;text-transform:uppercase;margin-bottom:14px;}
+.fc-term{font-family:'DM Serif Display',serif;font-size:22px;color:var(--text);margin-bottom:6px;}
+.fc-cat{font-size:10px;color:var(--accent4);font-family:'DM Mono',monospace;letter-spacing:.1em;text-transform:uppercase;margin-bottom:8px;}
+.fc-def{color:var(--dim);font-size:13.5px;line-height:1.7;}
+.fc-nav{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:8px;}
+.fc-btn{background:var(--card);border:1px solid var(--border);color:var(--dim);border-radius:8px;padding:7px 18px;cursor:pointer;font-size:13px;transition:all .15s;}
+.fc-btn:hover{border-color:var(--accent);color:var(--accent);}
+.fc-ctr{font-family:'DM Mono',monospace;font-size:12px;color:var(--muted);min-width:70px;text-align:center;}
+
+/* AI TUTOR */
+.tutor-container{background:var(--card);border:1px solid var(--border);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;height:560px;}
+.tutor-hdr{padding:14px 18px;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:9px;background:#131723;}
+.tdot{width:8px;height:8px;border-radius:50%;background:var(--success);box-shadow:0 0 7px var(--success);animation:pulse 2s infinite;}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.tname{font-weight:600;font-size:13.5px;}
+.tsub{font-size:11px;color:var(--muted);margin-left:auto;font-family:'DM Mono',monospace;}
+.tutor-msgs{flex:1;overflow-y:auto;padding:18px;display:flex;flex-direction:column;gap:12px;scrollbar-width:thin;scrollbar-color:var(--border) transparent;}
+.msg{display:flex;gap:9px;max-width:92%;animation:fadeUp .3s ease;}
+@keyframes fadeUp{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+.msg.user{flex-direction:row-reverse;margin-left:auto;}
+.mavatar{width:28px;height:28px;border-radius:7px;font-size:13px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.msg.ai .mavatar{background:rgba(79,195,247,.13);}
+.msg.user .mavatar{background:rgba(167,139,250,.13);}
+.mbubble{background:#1d2235;border:1px solid var(--border);border-radius:10px;padding:10px 14px;font-size:13.5px;line-height:1.65;color:var(--dim);}
+.msg.user .mbubble{background:rgba(167,139,250,.09);border-color:rgba(167,139,250,.22);color:var(--text);}
+.tutor-input-area{padding:14px 18px;border-top:1px solid var(--border);display:flex;gap:9px;background:#11141d;}
+.tinput{flex:1;background:#191e2d;border:1px solid var(--border);border-radius:8px;color:var(--text);font-family:'Inter',sans-serif;font-size:13.5px;padding:9px 13px;outline:none;transition:border-color .2s;resize:none;height:42px;}
+.tinput:focus{border-color:var(--accent);}
+.tsend{background:var(--accent);color:#080c14;border:none;border-radius:8px;padding:9px 16px;font-size:13px;font-weight:600;cursor:pointer;transition:opacity .15s;}
+.tsend:hover{opacity:.9;}
+.tsend:disabled{opacity:.35;cursor:default;}
+.quick-prompts{display:flex;flex-wrap:wrap;gap:7px;padding:0 18px 10px;background:#11141d;}
+.qbtn{background:none;border:1px solid var(--border);color:var(--muted);font-size:11.5px;padding:4px 11px;border-radius:20px;cursor:pointer;transition:all .15s;}
+.qbtn:hover{border-color:var(--accent);color:var(--accent);}
+.typing-dots span{display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--muted);animation:db 1.2s infinite;margin:0 1px;}
+.typing-dots span:nth-child(2){animation-delay:.2s;}
+.typing-dots span:nth-child(3){animation-delay:.4s;}
+@keyframes db{0%,80%,100%{transform:translateY(0)}40%{transform:translateY(-4px)}}
+
+/* TREE */
+.tree-node{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:9px 15px;display:inline-block;text-align:center;white-space:nowrap;font-family:'DM Mono',monospace;font-size:12px;}
+.tree-node.root{border-color:var(--accent);color:var(--accent);font-weight:600;}
+.tree-node.cns{border-color:var(--accent2);color:var(--accent2);}
+.tree-node.pns{border-color:var(--accent3);color:var(--accent3);}
+.tree-node.sub{border-color:var(--border);color:var(--dim);font-size:11px;}
+.tree-level{display:flex;justify-content:center;gap:18px;margin:6px 0;flex-wrap:wrap;}
+.tree-line{width:1px;height:16px;background:var(--border);margin:0 auto;}
+
+/* PROCESS STEPS */
+.steps{counter-reset:steps;display:flex;flex-direction:column;gap:8px;margin:10px 0;}
+.step{background:#171c2a;border:1px solid var(--border);border-radius:8px;padding:11px 16px 11px 48px;position:relative;font-size:13.5px;color:var(--dim);}
+.step::before{counter-increment:steps;content:counter(steps);position:absolute;left:14px;top:50%;transform:translateY(-50%);width:22px;height:22px;border-radius:50%;background:rgba(79,195,247,.15);color:var(--accent);font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;}
+.step strong{color:var(--text);}
+
+/* scrollbar */
+::-webkit-scrollbar{width:5px;height:5px;}
+::-webkit-scrollbar-track{background:transparent;}
+::-webkit-scrollbar-thumb{background:var(--border);border-radius:3px;}
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-meta">Welsh · Hole's Essentials · Unit 3 — Integration & Coordination</div>
+  <h1>Chapter 9: <span>The Nervous System</span></h1>
+  <div class="header-sub">Comprehensive Test-Prep Edition · High School A&P · 2nd Edition</div>
+  <div class="header-badges">
+    <span class="hbadge hbadge-blue">50 Flashcards</span>
+    <span class="hbadge hbadge-purple">40 Quiz Questions</span>
+    <span class="hbadge hbadge-green">AI Tutor Included</span>
+  </div>
+</div>
+
+<div class="nav-tabs">
+  <button class="tab-btn active" onclick="showTab('overview',this)">Overview</button>
+  <button class="tab-btn" onclick="showTab('neurons',this)">Neurons & Glia</button>
+  <button class="tab-btn" onclick="showTab('impulse',this)">Impulse & Synapse</button>
+  <button class="tab-btn" onclick="showTab('cns',this)">CNS: Brain & Spinal</button>
+  <button class="tab-btn" onclick="showTab('pns',this)">PNS & ANS</button>
+  <button class="tab-btn" onclick="showTab('vocab',this)">Flashcards</button>
+  <button class="tab-btn" onclick="showTab('quiz',this)">Quiz</button>
+  <button class="tab-btn" onclick="showTab('tutor',this)">AI Tutor</button>
+</div>
+
+<div class="content">
+
+<!-- ══════════════════════════════ OVERVIEW ══════════════════════════════ -->
+<div id="panel-overview" class="panel active">
+  <div class="section-label">Chapter Summary</div>
+  <div class="section-title">Nervous System — Master Overview</div>
+
+  <div class="stat-row">
+    <div class="stat-card"><div class="stat-num" style="color:var(--accent)">100B</div><div class="stat-lbl">Neurons in brain</div></div>
+    <div class="stat-card"><div class="stat-num" style="color:var(--accent2)">−70mV</div><div class="stat-lbl">Resting potential</div></div>
+    <div class="stat-card"><div class="stat-num" style="color:var(--accent3)">120m/s</div><div class="stat-lbl">Max conduction speed</div></div>
+    <div class="stat-card"><div class="stat-num" style="color:var(--accent4)">50+</div><div class="stat-lbl">Neurotransmitters</div></div>
+    <div class="stat-card"><div class="stat-num" style="color:var(--accent5)">31</div><div class="stat-lbl">Spinal nerve pairs</div></div>
+  </div>
+
+  <div class="grid-2" style="margin-bottom:14px;">
+    <div class="card">
+      <div class="card-title">🧩 3 Core Functions</div>
+      <ul>
+        <li><strong>Sensory (Afferent):</strong> Receptors detect internal & external stimuli; impulses travel to CNS for processing</li>
+        <li><strong>Integrative:</strong> CNS analyzes sensory info, forms perceptions, stores memories, and makes decisions</li>
+        <li><strong>Motor (Efferent):</strong> CNS sends commands to effectors (muscles, glands) to produce a response</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title">🔬 2 Cell Categories</div>
+      <ul>
+        <li><strong>Neurons:</strong> Excitable cells that generate and transmit electrical impulses; amitotic (cannot divide)</li>
+        <li><strong>Neuroglia (Glial cells):</strong> Non-excitable support cells; outnumber neurons 10:1; can divide; provide structure, insulation, immune defense, and nutrition</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card" style="margin-bottom:14px;">
+    <div class="card-title">🌿 Complete Organizational Hierarchy</div>
+    <div style="overflow-x:auto;padding-top:10px;">
+      <div>
+        <div class="tree-level"><div class="tree-node root">Nervous System</div></div>
+        <div class="tree-line"></div>
+        <div class="tree-level">
+          <div style="text-align:center;">
+            <div class="tree-node cns">Central Nervous System (CNS)</div>
+            <div style="display:flex;gap:8px;justify-content:center;margin-top:6px;">
+              <div class="tree-node sub" style="border-color:rgba(167,139,250,.3);">Brain (cerebrum, diencephalon, brainstem, cerebellum)</div>
+              <div class="tree-node sub" style="border-color:rgba(167,139,250,.3);">Spinal Cord (31 segments)</div>
+            </div>
+          </div>
+          <div style="text-align:center;">
+            <div class="tree-node pns">Peripheral Nervous System (PNS)</div>
+            <div style="display:flex;gap:8px;justify-content:center;margin-top:6px;flex-wrap:wrap;">
+              <div style="text-align:center;">
+                <div class="tree-node sub" style="border-color:rgba(52,211,153,.3);color:var(--accent3);">Somatic NS</div>
+                <div style="font-size:10.5px;color:var(--muted);margin-top:3px;">Voluntary · Skeletal muscle<br>12 cranial + 31 spinal nerves</div>
+              </div>
+              <div style="text-align:center;">
+                <div class="tree-node sub" style="border-color:rgba(52,211,153,.3);color:var(--accent3);">Autonomic NS (ANS)</div>
+                <div style="display:flex;gap:6px;margin-top:4px;justify-content:center;">
+                  <div style="text-align:center;">
+                    <div class="tree-node sub" style="font-size:10px;border-color:rgba(251,146,60,.35);color:var(--accent4);">Sympathetic<br>"Fight-or-flight"</div>
+                  </div>
+                  <div style="text-align:center;">
+                    <div class="tree-node sub" style="font-size:10px;border-color:rgba(244,114,182,.35);color:var(--accent5);">Parasympathetic<br>"Rest-and-digest"</div>
+                  </div>
+                  <div style="text-align:center;">
+                    <div class="tree-node sub" style="font-size:10px;border-color:rgba(250,204,21,.35);color:var(--accent6);">Enteric NS<br>GI tract control</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-title">📋 Chapter Learning Objectives</div>
+      <ul>
+        <li>Distinguish CNS from PNS in structure and function</li>
+        <li>Identify all parts of a neuron and their roles</li>
+        <li>Classify neurons by structure and function</li>
+        <li>Explain all neuroglial cell types and locations</li>
+        <li>Describe resting potential and how it is maintained</li>
+        <li>Trace the steps of an action potential</li>
+        <li>Explain synaptic transmission including neurotransmitters</li>
+        <li>Identify brain regions and their specific functions</li>
+        <li>Describe spinal cord structure (gray/white matter, tracts)</li>
+        <li>Compare sympathetic and parasympathetic divisions</li>
+        <li>Explain the reflex arc pathway</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title">⚡ High-Yield Test Topics</div>
+      <ul>
+        <li><span class="badge b-orange">Frequently Tested</span> Action potential stages (depolarization → repolarization)</li>
+        <li><span class="badge b-orange">Frequently Tested</span> Glial cell types, locations & functions</li>
+        <li><span class="badge b-orange">Frequently Tested</span> Sympathetic vs. parasympathetic effects</li>
+        <li><span class="badge b-orange">Frequently Tested</span> Brain lobes and their functions</li>
+        <li><span class="badge b-blue">Know Cold</span> Sodium-potassium pump (3 Na⁺ out / 2 K⁺ in)</li>
+        <li><span class="badge b-blue">Know Cold</span> All-or-nothing principle</li>
+        <li><span class="badge b-blue">Know Cold</span> Reflex arc 5-step pathway</li>
+        <li><span class="badge b-green">Clinical</span> MS (demyelination), Parkinson's (dopamine loss), Alzheimer's, ALS</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════ NEURONS & GLIA ══════════════════════════════ -->
+<div id="panel-neurons" class="panel">
+  <div class="section-label">Deep Dive · Section 1</div>
+  <div class="section-title">Neurons & Neuroglial Cells</div>
+
+  <!-- Neuron Structure -->
+  <div class="concept-group">
+    <div class="concept-header" onclick="toggleConcept(this)">
+      <div class="concept-header-left"><span class="concept-num">9.1</span><span class="concept-name">Neuron Anatomy — Parts & Functions</span></div>
+      <span class="concept-arrow">▾</span>
+    </div>
+    <div class="concept-body">
+      <p>A neuron is a highly specialized, excitable cell. Most neurons are <strong>amitotic</strong> — they cannot divide after early development, meaning lost neurons are rarely replaced. This is why brain and spinal cord injuries are so damaging.</p>
+      <h4>Structural Components</h4>
+      <table class="data-table">
+        <thead><tr><th>Part</th><th>Description</th><th>Function</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Cell Body (Soma/Perikaryon)</strong></td><td>Contains nucleus, nucleolus, Nissl bodies (rough ER), mitochondria, Golgi apparatus</td><td>Metabolic center; synthesizes proteins and neurotransmitters; integrates incoming signals</td></tr>
+          <tr><td><strong>Dendrites</strong></td><td>Multiple short, branching processes; covered in dendritic spines; surface area is enormous</td><td>Receive incoming signals from other neurons or receptors; conduct graded potentials toward soma</td></tr>
+          <tr><td><strong>Axon (Nerve Fiber)</strong></td><td>Single, long process; originates at the axon hillock; may be myelinated; ends in telodendria</td><td>Conducts action potentials away from cell body; the "output" cable of the neuron</td></tr>
+          <tr><td><strong>Axon Hillock</strong></td><td>Cone-shaped region where axon joins cell body; highest density of voltage-gated Na⁺ channels</td><td>Site where action potentials are initiated ("trigger zone")</td></tr>
+          <tr><td><strong>Myelin Sheath</strong></td><td>Multiple layers of Schwann cell (PNS) or oligodendrocyte (CNS) membrane wrapped around the axon</td><td>Electrical insulator; greatly speeds impulse conduction via saltatory conduction</td></tr>
+          <tr><td><strong>Nodes of Ranvier</strong></td><td>Gaps in myelin sheath spaced ~1–2 mm apart</td><td>Sites where action potential "jumps" during saltatory conduction; ions can flow</td></tr>
+          <tr><td><strong>Synaptic Knobs (Boutons)</strong></td><td>Bulb-shaped endings of telodendria containing synaptic vesicles and mitochondria</td><td>Release neurotransmitters into the synaptic cleft</td></tr>
+          <tr><td><strong>Neurofibrils</strong></td><td>Protein filaments (actin, intermediate filaments) in the cytoplasm</td><td>Structural support; axonal transport</td></tr>
+        </tbody>
+      </table>
+      <div class="hbox hbox-blue"><strong>Axonal Transport:</strong> Anterograde transport (soma → synaptic knob) moves organelles and neurotransmitters down the axon via kinesin motors. Retrograde transport (knob → soma) returns used materials using dynein motors. Some viruses (herpes, rabies) hijack retrograde transport to enter the CNS.</div>
+    </div>
+  </div>
+
+  <!-- Neuron Classification -->
+  <div class="concept-group">
+    <div class="concept-header" onclick="toggleConcept(this)">
+      <div class="concept-header-left"><span class="concept-num">9.2</span><span class="concept-name">Neuron Classification — Structure & Function</span></div>
+      <span class="concept-arrow">▾</span>
+    </div>
+    <div class="concept-body">
+      <h4>Classification by Structure (number of processes)</h4>
+      <table class="data-table">
+        <thead><tr><th>Type</th><th>Processes</th><th>Location / Example</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Multipolar</strong></td><td>One axon + multiple dendrites (most common)</td><td>Motor neurons of spinal cord, interneurons of brain; most neurons in the CNS</td></tr>
+          <tr><td><strong>Bipolar</strong></td><td>One axon + one dendrite (rare)</td><td>Retina (vision), olfactory epithelium, cochlea (hearing)</td></tr>
+          <tr><td><strong>Unipolar (Pseudounipolar)</strong></td><td>Single process divides into peripheral & central branches</td><td>Sensory neurons in dorsal root ganglia; cell body in ganglion, not in CNS</td></tr>
+          <tr><td><strong>Anaxonic</strong></td><td>No distinct axon; all processes look like dendrites</td><td>Some CNS interneurons, amacrine cells in retina</td></tr>
+        </tbody>
+      </table>
+      <h4>Classification by Function</h4>
+      <table class="data-table">
+        <thead><tr><th>Type</th><th>Also Called</th><th>Direction</th><th>Function</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Sensory neurons</strong></td><td>Afferent</td><td>Periphery → CNS</td><td>Carry signals from sensory receptors (skin, eyes, ears, viscera) to CNS for processing</td></tr>
+          <tr><td><strong>Interneurons</strong></td><td>Association neurons</td><td>Within CNS only</td><td>Connect sensory and motor neurons; process, analyze, and route information; 99% of all neurons</td></tr>
+          <tr><td><strong>Motor neurons</strong></td><td>Efferent</td><td>CNS → periphery</td><td>Carry commands from CNS to muscles (causing contraction) or glands (causing secretion)</td></tr>
+        </tbody>
+      </table>
+      <div class="hbox hbox-purple"><strong>Memory tip — SAME/DAVE:</strong> <strong>S</strong>ensory = <strong>A</strong>fferent = <strong>M</strong>uscles/<strong>E</strong>xternal → CNS. <strong>M</strong>otor = <strong>E</strong>fferent = CNS → <strong>E</strong>ffectors. Or: <strong>DAVE</strong> — <strong>D</strong>endrites <strong>A</strong>fferent → cell body → <strong>V</strong>oltage down <strong>A</strong>xon <strong>E</strong>fferent.</div>
+    </div>
+  </div>
+
+  <!-- Neuroglial Cells -->
+  <div class="concept-group">
+    <div class="concept-header" onclick="toggleConcept(this)">
+      <div class="concept-header-left"><span class="concept-num">9.3</span><span class="concept-name">Neuroglial Cells — Complete Reference</span></div>
+      <span class="concept-arrow">▾</span>
+    </div>
+    <div class="concept-body">
+      <p>Neuroglia (glial cells) are the support cells of the nervous system. They outnumber neurons roughly 10:1 and account for about half the brain's volume. Unlike neurons, they can divide (mitotic) and are the source of most brain tumors (gliomas).</p>
+      <h4>CNS Glial Cells (4 types)</h4>
+      <table class="data-table">
+        <thead><tr><th>Cell</th><th>Structure</th><th>Functions</th><th>Clinical Note</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Astrocytes</strong> <span class="badge b-blue">Most abundant</span></td><td>Star-shaped; many long processes; "end feet" contact capillaries and neurons</td><td>Form blood-brain barrier; regulate extracellular ion/neurotransmitter concentrations; provide metabolic support; guide neuron migration; form glial scars after injury</td><td>Glioblastoma (most aggressive brain tumor) arises from astrocytes</td></tr>
+          <tr><td><strong>Oligodendrocytes</strong></td><td>Few processes; each cell myelinates multiple CNS axons (up to 50 axons per cell)</td><td>Form myelin sheaths in CNS; speed saltatory conduction; maintain axon integrity</td><td>Destroyed in Multiple Sclerosis → demyelination → slowed/blocked nerve conduction → neurological symptoms</td></tr>
+          <tr><td><strong>Microglial cells</strong></td><td>Smallest glial cells; irregular shape; derived from monocytes (immune lineage)</td><td>CNS immune defense: phagocytize pathogens, dead cells, and cellular debris; monitor CNS health; release cytokines</td><td>Activated in Alzheimer's, HIV encephalitis, traumatic brain injury</td></tr>
+          <tr><td><strong>Ependymal cells</strong></td><td>Cuboidal-to-columnar epithelium; ciliated; line brain ventricles and central canal of spinal cord</td><td>Produce cerebrospinal fluid (CSF); cilia circulate CSF; form blood-CSF barrier at choroid plexus</td><td>Ependymomas are tumors of these cells</td></tr>
+        </tbody>
+      </table>
+      <h4>PNS Glial Cells (2 types)</h4>
+      <table class="data-table">
+        <thead><tr><th>Cell</th><th>Structure</th><th>Functions</th><th>Clinical Note</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Schwann Cells (Neurolemmocytes)</strong></td><td>Each cell wraps ONE segment of ONE peripheral axon; nucleus visible in neurilemma layer</td><td>Form myelin in PNS; neurilemma (outer layer) is essential for peripheral nerve regeneration after injury</td><td>Guillain-Barré syndrome: immune attack on Schwann cells → ascending paralysis. Unlike CNS, PNS can regenerate because Schwann cells guide regrowth.</td></tr>
+          <tr><td><strong>Satellite Cells</strong></td><td>Flat cells surrounding neuron cell bodies in ganglia</td><td>Regulate chemical environment around peripheral ganglionic neurons; provide nutrients; structural support</td><td>May be involved in chronic pain conditions</td></tr>
+        </tbody>
+      </table>
+      <div class="hbox hbox-green"><strong>Key distinction:</strong> CNS regeneration is very limited because oligodendrocytes do NOT support regrowth and release inhibitory signals. PNS regeneration IS possible because Schwann cells form a regeneration tube (bands of Büngner) that guides the regrowth of axons at ~1–4 mm/day.</div>
+    </div>
+  </div>
+
+  <!-- Nerve structure -->
+  <div class="concept-group">
+    <div class="concept-header" onclick="toggleConcept(this)">
+      <div class="concept-header-left"><span class="concept-num">9.4</span><span class="concept-name">Nerve Structure — From Axon to Nerve Trunk</span></div>
+      <span class="concept-arrow">▾</span>
+    </div>
+    <div class="concept-body">
+      <p>A <strong>nerve</strong> is a bundle of axons (nerve fibers) in the PNS — analogous to a wire bundle. Each level of organization has its own connective tissue wrapping:</p>
+      <table class="data-table">
+        <thead><tr><th>Structure</th><th>Contents</th><th>Connective Tissue Sheath</th></tr></thead>
+        <tbody>
+          <tr><td>Nerve fiber</td><td>Single axon + myelin + Schwann cell</td><td>Endoneurium (innermost)</td></tr>
+          <tr><td>Fascicle</td><td>Bundle of nerve fibers</td><td>Perineurium (middle layer)</td></tr>
+          <tr><td>Nerve (nerve trunk)</td><td>Bundle of fascicles + blood vessels</td><td>Epineurium (outermost)</td></tr>
+        </tbody>
+      </table>
+      <p><strong>Mixed nerves</strong> contain both afferent (sensory) and efferent (motor) fibers — most spinal nerves are mixed. <strong>Sensory nerves</strong> carry only afferent fibers. <strong>Motor nerves</strong> carry only efferent fibers.</p>
+      <p>A <strong>ganglion</strong> is a cluster of neuron cell bodies located <em>outside</em> the CNS (in the PNS). A <strong>nucleus</strong> is a cluster of neuron cell bodies <em>inside</em> the CNS. A <strong>tract</strong> is a bundle of myelinated axons within the CNS.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════ IMPULSE & SYNAPSE ══════════════════════════════ -->
+<div id="panel-impulse" class="panel">
+  <div class="section-label">Deep Dive · Section 2</div>
+  <div class="section-title">Nerve Impulse & Synaptic Transmission</div>
+
+  <div class="concept-group">
+    <div class="concept-header" onclick="toggleConcept(this)">
+      <div class="concept-header-left"><span class="concept-num">9.5</span><span class="concept-name">Membrane Potentials — Resting State</span></div>
+      <span class="concept-arrow">▾</span>
+    </div>
+    <div class="concept-body">
+      <p>The <strong>resting membrane potential (RMP)</strong> of a neuron is approximately <strong>−70 mV</strong> (inside negative relative to outside). This electrical gradient is maintained by two mechanisms:</p>
+      <h4>1. Sodium-Potassium (Na⁺/K⁺) ATPase Pump</h4>
+      <p>This active transport protein uses ATP to pump <strong>3 Na⁺ OUT</strong> for every <strong>2 K⁺ IN</strong>. This creates:</p>
+      <ul>
+        <li>High Na⁺ concentration outside the cell (extracellular)</li>
+        <li>High K⁺ concentration inside the cell (intracellular)</li>
+        <li>Net negative charge inside because more positive ions leave than enter</li>
+      </ul>
+      <h4>2. Leak Channels (Passive)</h4>
+      <ul>
+        <li>The membrane has more K⁺ leak channels than Na⁺ leak channels</li>
+        <li>K⁺ tends to diffuse OUT (down concentration gradient), leaving behind negative proteins</li>
+        <li>The large negatively charged proteins (anions) inside cannot cross the membrane</li>
+        <li>This unequal distribution of charges maintains the −70 mV resting potential</li>
+      </ul>
+      <div class="hbox hbox-blue"><strong>Ion Distribution Summary at Rest:</strong><br>
+      Outside: High Na⁺, High Cl⁻, Low K⁺<br>
+      Inside: Low Na⁺, High K⁺, High organic anions (proteins, phosphates)<br>
+      Net charge: Outside (+), Inside (−) → Polarized membrane</div>
+      <h4>Graded Potentials</h4>
+      <p>A <strong>graded potential</strong> is a local change in membrane potential triggered by a stimulus. Unlike action potentials, graded potentials vary in size with stimulus strength, decrease with distance, and can be summed. They occur in dendrites and the cell body and are used to determine whether an action potential will fire.</p>
+    </div>
+  </div>
+
+  <div class="concept-group">
+    <div class="concept-header" onclick="toggleConcept(this)">
+      <div class="concept-header-left"><span class="concept-num">9.6</span><span class="concept-name">Action Potential — Step-by-Step Mechanism</span></div>
+      <span class="concept-arrow">▾</span>
+    </div>
+    <div class="concept-body">
+      <p>An <strong>action potential (nerve impulse)</strong> is an all-or-none, self-propagating wave of electrical change along a neuron's axon. It is triggered when the membrane depolarizes to threshold (~−55 mV).</p>
+      <div class="steps">
+        <div class="step"><strong>Resting (Polarized):</strong> Membrane at −70 mV. Voltage-gated Na⁺ and K⁺ channels are closed. Na⁺/K⁺ pump maintains ion gradients.</div>
+        <div class="step"><strong>Depolarizing stimulus reaches threshold (−55 mV):</strong> A stimulus causes enough Na⁺ to leak in that the membrane reaches the threshold. At this point, voltage-gated Na⁺ channels open automatically (positive feedback).</div>
+        <div class="step"><strong>Depolarization (+30 mV peak):</strong> Na⁺ rushes rapidly into the cell down its electrochemical gradient. Membrane potential reverses — inside becomes positive (~+30 mV). This is the "rising phase" of the action potential spike.</div>
+        <div class="step"><strong>Repolarization:</strong> Voltage-gated Na⁺ channels close (inactivated). Voltage-gated K⁺ channels open with a slight delay. K⁺ rushes OUT of the cell, restoring negative interior. Membrane potential falls back toward −70 mV.</div>
+        <div class="step"><strong>Hyperpolarization (After-hyperpolarization):</strong> K⁺ channels are slow to close; K⁺ continues briefly leaving, causing the membrane to overshoot slightly below −70 mV (to ~−80 mV). This is the relative refractory period — a stronger-than-normal stimulus can still fire.</div>
+        <div class="step"><strong>Restoration:</strong> K⁺ channels finally close; Na⁺/K⁺ pump gradually restores original ion distribution. Membrane returns to −70 mV resting state.</div>
+      </div>
+      <h4>Refractory Periods</h4>
+      <table class="data-table">
+        <thead><tr><th>Period</th><th>When</th><th>Ion Channels</th><th>Effect</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Absolute Refractory Period</strong></td><td>During depolarization & early repolarization</td><td>Na⁺ channels open or inactivated</td><td>NO action potential possible regardless of stimulus strength — ensures one-way propagation</td></tr>
+          <tr><td><strong>Relative Refractory Period</strong></td><td>During hyperpolarization</td><td>K⁺ channels still open; Na⁺ channels recovering</td><td>Action potential possible ONLY with a stronger-than-threshold stimulus</td></tr>
+        </tbody>
+      </table>
+      <div class="hbox hbox-orange"><strong>Why refractory periods matter:</strong> They ensure that action potentials travel in ONE direction only (away from soma toward synaptic knobs) and limit the maximum frequency of firing. Without them, the axon could fire backward or sustain uncontrolled activity.</div>
+      <h4>Conduction Velocity Factors</h4>
+      <ul>
+        <li><strong>Myelination:</strong> Myelinated fibers conduct MUCH faster (up to 120 m/s) than unmyelinated (0.5–2 m/s) via <em>saltatory conduction</em> — action potential "jumps" from node to node</li>
+        <li><strong>Axon diameter:</strong> Larger diameter = less resistance = faster conduction</li>
+        <li><strong>Temperature:</strong> Higher temperature = faster conduction (explains why cold slows reflexes)</li>
+      </ul>
+      <div class="hbox hbox-purple"><strong>Saltatory Conduction:</strong> In myelinated fibers, depolarization occurs ONLY at the Nodes of Ranvier. The impulse "leaps" from node to node rather than slowly propagating along the entire membrane. This is both faster and more energy-efficient (less ion exchange to restore = less ATP needed).</div>
+    </div>
+  </div>
+
+  <div class="concept-group">
+    <div class="concept-header" onclick="toggleConcept(this)">
+      <div class="concept-header-left"><span class="concept-num">9.7</span><span class="concept-name">Synaptic Transmission — Detailed Mechanism</span></div>
+      <span class="concept-arrow">▾</span>
+    </div>
+    <div class="concept-body">
+      <p>A <strong>synapse</strong> is the junction between two neurons or between a neuron and an effector. Chemical synapses use neurotransmitters to carry the signal across the synaptic cleft (~20–40 nm wide). This is a <em>one-way</em> junction — signals only travel from presynaptic to postsynaptic.</p>
+      <div class="steps">
+        <div class="step"><strong>Action potential arrives</strong> at the presynaptic terminal (synaptic knob)</div>
+        <div class="step"><strong>Voltage-gated Ca²⁺ channels open</strong> — Ca²⁺ flows INTO the terminal from extracellular fluid</div>
+        <div class="step"><strong>Ca²⁺ triggers exocytosis</strong> — synaptic vesicles fuse with the presynaptic membrane and release neurotransmitters into the synaptic cleft</div>
+        <div class="step"><strong>Neurotransmitters diffuse</strong> across the synaptic cleft and bind to <em>specific receptor proteins</em> on the postsynaptic membrane</div>
+        <div class="step"><strong>Ion channels open</strong> on postsynaptic membrane — either excitatory (EPSP) or inhibitory (IPSP) effect is produced</div>
+        <div class="step"><strong>Neurotransmitter removal</strong> — signal is terminated by: (a) reuptake into presynaptic terminal, (b) enzymatic degradation (e.g., acetylcholinesterase breaks down ACh), or (c) diffusion away from the cleft</div>
+      </div>
+
+      <h4>Excitatory vs. Inhibitory Postsynaptic Potentials</h4>
+      <table class="data-table">
+        <thead><tr><th>Type</th><th>Abbreviation</th><th>Ion Movement</th><th>Effect on Threshold</th></tr></thead>
+        <tbody>
+          <tr><td>Excitatory Postsynaptic Potential</td><td>EPSP</td><td>Na⁺ flows in; membrane depolarizes (less negative)</td><td>Moves membrane CLOSER to threshold — increases chance of action potential</td></tr>
+          <tr><td>Inhibitory Postsynaptic Potential</td><td>IPSP</td><td>K⁺ flows out or Cl⁻ flows in; membrane hyperpolarizes (more negative)</td><td>Moves membrane AWAY from threshold — decreases chance of action potential</td></tr>
+        </tbody>
+      </table>
+
+      <h4>Summation</h4>
+      <p>A single EPSP is usually insufficient to trigger an action potential. Summation allows subthreshold signals to combine:</p>
+      <ul>
+        <li><strong>Temporal summation:</strong> Rapid, repeated stimuli from ONE presynaptic neuron accumulate before the previous EPSP fades</li>
+        <li><strong>Spatial summation:</strong> Multiple presynaptic neurons fire simultaneously, combining their EPSPs at the same postsynaptic neuron</li>
+        <li>Summation occurs at the <strong>axon hillock</strong> where all incoming signals are integrated</li>
+      </ul>
+
+      <h4>Key Neurotransmitters</h4>
+      <table class="data-table">
+        <thead><tr><th>Neurotransmitter</th><th>Location</th><th>Effect</th><th>Clinical Relevance</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Acetylcholine (ACh)</strong></td><td>NMJ, ANS ganglia, parasympathetic targets, some brain areas</td><td>Excitatory at NMJ; variable in ANS</td><td>Broken down by acetylcholinesterase (AChE). Nerve agents/organophosphates inhibit AChE → prolonged muscle contraction → death. Myasthenia gravis: autoantibodies destroy ACh receptors</td></tr>
+          <tr><td><strong>Dopamine</strong></td><td>Substantia nigra, limbic system, prefrontal cortex</td><td>Variable; involved in reward, movement, motivation</td><td>Parkinson's disease: loss of dopamine-producing neurons → tremors, rigidity. Schizophrenia: excess dopamine activity. Cocaine/amphetamines block dopamine reuptake</td></tr>
+          <tr><td><strong>Norepinephrine (NE)</strong></td><td>Post-ganglionic sympathetic neurons, brainstem (locus coeruleus)</td><td>Generally excitatory; increases HR, alertness</td><td>Low NE linked to depression. SSNRIs increase NE. Epinephrine (adrenaline) is its adrenal medulla counterpart</td></tr>
+          <tr><td><strong>Serotonin (5-HT)</strong></td><td>Raphe nuclei (brainstem), widespread projections</td><td>Mood, sleep, appetite regulation; inhibitory in many regions</td><td>Low serotonin → depression and anxiety. SSRIs (Prozac, Zoloft) block serotonin reuptake → more available</td></tr>
+          <tr><td><strong>GABA</strong></td><td>Widespread in CNS; most common inhibitory NT</td><td>Inhibitory — hyperpolarizes postsynaptic membrane</td><td>Reduced GABA → anxiety, seizures. Benzodiazepines (Valium) and alcohol enhance GABA effects</td></tr>
+          <tr><td><strong>Glutamate</strong></td><td>Widespread in CNS; most common excitatory NT</td><td>Excitatory — major role in memory (LTP)</td><td>Excitotoxicity: excess glutamate during stroke/injury → overstimulation → neuron death</td></tr>
+          <tr><td><strong>Endorphins/Enkephalins</strong></td><td>Brain and spinal cord</td><td>Bind opioid receptors; inhibit pain signals</td><td>"Natural painkillers." Opioid drugs (morphine, heroin) mimic these. Released during exercise ("runner's high")</td></tr>
+          <tr><td><strong>Substance P</strong></td><td>Spinal cord, brain; pain pathways</td><td>Excitatory; transmits pain signals from periphery to brain</td><td>Involved in chronic pain conditions. Capsaicin (chili peppers) depletes Substance P → temporary pain relief</td></tr>
+        </tbody>
+      </table>
+      <div class="hbox hbox-yellow"><strong>Neuromuscular Junction (NMJ):</strong> A specialized synapse between a motor neuron and a skeletal muscle fiber. ACh is released, binds nicotinic receptors → Na⁺ flows in → muscle action potential → contraction. AChE in the cleft rapidly breaks down ACh to terminate contraction.</div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════ CNS ══════════════════════════════ -->
+<div id="panel-cns" class="panel">
+  <div class="section-label">Deep Dive · Section 3</div>
+  <div class="section-title">CNS — Brain & Spinal Cord</div>
+
+  <div class="concept-group">
+    <div class="concept-header" onclick="toggleConcept(this)">
+      <div class="concept-header-left"><span class="concept-num">9.8</span><span class="concept-name">Meninges, CSF & Blood-Brain Barrier</span></div>
+      <span class="concept-arrow">▾</span>
+    </div>
+    <div class="concept-body">
+      <p>The CNS (brain and spinal cord) is protected by three layers of connective tissue membranes collectively called the <strong>meninges</strong> (singular: meninx):</p>
+      <table class="data-table">
+        <thead><tr><th>Layer</th><th>Description</th><th>Clinical Note</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Dura mater</strong> ("tough mother")</td><td>Outermost; thick, leathery fibrous CT; forms venous sinuses; 2 layers in cranium (periosteal + meningeal)</td><td>Epidural space: between dura and vertebrae — site of epidural injections. Epidural hematoma: blood between skull and dura (usually arterial).</td></tr>
+          <tr><td><strong>Arachnoid mater</strong></td><td>Middle; thin, web-like membrane; subdural space between dura and arachnoid</td><td>Subdural hematoma: blood between dura and arachnoid (usually venous, slower bleed). Subarachnoid space contains CSF.</td></tr>
+          <tr><td><strong>Pia mater</strong> ("tender mother")</td><td>Innermost; delicate; closely adheres to brain/cord surface; follows all gyri and sulci</td><td>Meningitis: inflammation of meninges (bacterial or viral); stiff neck, headache, photophobia — can be fatal</td></tr>
+        </tbody>
+      </table>
+      <h4>Cerebrospinal Fluid (CSF)</h4>
+      <ul>
+        <li>Produced by <strong>choroid plexus</strong> (ependymal cells + capillaries) in the brain's ventricles (~500 mL/day; ~150 mL present at any time)</li>
+        <li>Composition: Similar to blood plasma but very little protein; contains glucose, ions, some white cells</li>
+        <li>Functions: Cushions CNS from trauma; buoyancy (brain "floats" — reduces its effective weight from ~1.5 kg to ~25 g); removes metabolic wastes; carries hormones</li>
+        <li>Circulates: Lateral ventricles → 3rd ventricle → cerebral aqueduct → 4th ventricle → subarachnoid space → reabsorbed by arachnoid villi into venous blood</li>
+        <li><strong>Hydrocephalus:</strong> Blockage of CSF flow → pressure buildup → brain damage if untreated; treated with a shunt</li>
+        <li><strong>Lumbar puncture (spinal tap):</strong> CSF sampled at L3–L4 to diagnose meningitis, bleeding, MS</li>
+      </ul>
+      <h4>Blood-Brain Barrier (BBB)</h4>
+      <ul>
+        <li>Formed by tight junctions between capillary endothelial cells + astrocyte end-feet</li>
+        <li><strong>Allows through:</strong> Lipid-soluble substances (O₂, CO₂, glucose via carriers, alcohol, anesthetics, many drugs)</li>
+        <li><strong>Blocks:</strong> Most large molecules, many drugs, toxins, pathogens</li>
+        <li>Areas WITHOUT BBB (circumventricular organs): hypothalamus, posterior pituitary, area postrema (vomiting center) — these need to sample blood chemistry</li>
+        <li>Disrupted in: meningitis, stroke, brain tumors, trauma</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="concept-group">
+    <div class="concept-header" onclick="toggleConcept(this)">
+      <div class="concept-header-left"><span class="concept-num">9.9</span><span class="concept-name">The Brain — Regions, Structures & Functions</span></div>
+      <span class="concept-arrow">▾</span>
+    </div>
+    <div class="concept-body">
+      <p>The brain contains approximately 100 billion neurons. It is divided into 4 major regions: <strong>Cerebrum, Diencephalon, Brainstem,</strong> and <strong>Cerebellum</strong>.</p>
+      <h4>1. Cerebrum</h4>
+      <p>The largest region (~85% of brain mass). Divided into left and right hemispheres connected by the <strong>corpus callosum</strong> (a large white matter tract of ~200 million axons). The outer layer is the <strong>cerebral cortex</strong> (gray matter; 2–4 mm thick; folded into gyri/sulci to increase surface area). Beneath is white matter (myelinated tracts).</p>
+      <table class="data-table">
+        <thead><tr><th>Lobe</th><th>Location</th><th>Primary Functions</th><th>Key Areas</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Frontal Lobe</strong></td><td>Anterior; behind forehead</td><td>Voluntary motor control; executive function (planning, judgment, decision-making); personality; speech production; working memory</td><td>Primary motor cortex (precentral gyrus); prefrontal cortex; Broca's area (left hemisphere; expressive/motor speech)</td></tr>
+          <tr><td><strong>Parietal Lobe</strong></td><td>Superior; behind central sulcus</td><td>Somatic sensory processing (touch, pain, temperature, proprioception); spatial awareness; integrating sensory info</td><td>Primary somatosensory cortex (postcentral gyrus) — mapped as "sensory homunculus"</td></tr>
+          <tr><td><strong>Temporal Lobe</strong></td><td>Lateral; below lateral sulcus</td><td>Hearing; language comprehension; long-term memory formation; complex visual recognition (faces); emotion</td><td>Primary auditory cortex; Wernicke's area (left hemisphere; receptive/sensory speech); hippocampus nearby</td></tr>
+          <tr><td><strong>Occipital Lobe</strong></td><td>Posterior; back of skull</td><td>Visual processing; object recognition; color, motion, depth perception</td><td>Primary visual cortex; visual association areas</td></tr>
+          <tr><td><strong>Insula</strong></td><td>Deep; folded beneath lateral sulcus</td><td>Taste; autonomic regulation; pain; body awareness; social emotions</td><td>Sometimes listed as 5th lobe</td></tr>
+        </tbody>
+      </table>
+      <div class="hbox hbox-blue"><strong>Broca's vs. Wernicke's Area:</strong><br>
+      <strong>Broca's area</strong> (frontal lobe) = speech PRODUCTION. Broca's aphasia: can understand speech but speaks with difficulty — short, effortful phrases.<br>
+      <strong>Wernicke's area</strong> (temporal lobe) = speech COMPREHENSION. Wernicke's aphasia: fluent speech but makes no sense; cannot understand language.</div>
+
+      <h4>2. Diencephalon</h4>
+      <table class="data-table">
+        <thead><tr><th>Structure</th><th>Function</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Thalamus</strong></td><td>"Relay station" of brain — ALL sensory signals (except smell) pass through thalamus before reaching cerebral cortex. Also involved in arousal and consciousness.</td></tr>
+          <tr><td><strong>Hypothalamus</strong></td><td>Master homeostasis regulator: body temperature, hunger, thirst, sleep-wake cycle (circadian rhythm), water balance (ADH secretion), sexual behavior, emotions. Controls pituitary gland (via releasing/inhibiting hormones) — connects nervous and endocrine systems.</td></tr>
+          <tr><td><strong>Epithalamus</strong></td><td>Contains pineal gland (secretes melatonin — regulates sleep cycles) and habenular nuclei.</td></tr>
+          <tr><td><strong>Subthalamus</strong></td><td>Motor function regulation; part of basal ganglia circuit.</td></tr>
+        </tbody>
+      </table>
+
+      <h4>3. Brainstem</h4>
+      <table class="data-table">
+        <thead><tr><th>Region</th><th>Location</th><th>Key Functions</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Midbrain (Mesencephalon)</strong></td><td>Superior brainstem</td><td>Visual & auditory reflexes (superior/inferior colliculi); red nucleus (motor coordination); substantia nigra (dopamine production — lost in Parkinson's); houses CN III, IV</td></tr>
+          <tr><td><strong>Pons</strong></td><td>Anterior brainstem, bulges forward</td><td>Relay between cerebrum and cerebellum; helps regulate breathing rate/depth (pneumotaxic and apneustic centers); houses CN V, VI, VII, VIII</td></tr>
+          <tr><td><strong>Medulla Oblongata</strong></td><td>Inferior brainstem; continuous with spinal cord</td><td>VITAL AUTONOMIC CENTERS: cardiac center (HR), vasomotor center (BP/vessel diameter), respiratory center (breathing rhythm); swallowing, coughing, sneezing, vomiting reflexes; houses CN IX, X, XI, XII. Decussation (crossing) of motor tracts occurs here.</td></tr>
+        </tbody>
+      </table>
+      <div class="hbox hbox-orange"><strong>Reticular Formation:</strong> A diffuse network of neurons running through the brainstem. The Reticular Activating System (RAS) controls consciousness, arousal, and sleep-wake transitions. Damage to RAS → coma. Anesthetics work partly by suppressing RAS activity.</div>
+
+      <h4>4. Cerebellum</h4>
+      <ul>
+        <li>Located posterior to brainstem; two hemispheres connected by the vermis</li>
+        <li>Outer cortex = gray matter (Purkinje cells); inner = white matter ("arbor vitae" — tree of life appearance)</li>
+        <li>Receives input from: motor cortex (what movement is planned), proprioceptors and vestibular system (what body is actually doing)</li>
+        <li>Functions: Coordinates smooth, precise voluntary movements; maintains balance and posture; motor learning (e.g., learning to ride a bike); fine-tunes motor programs</li>
+        <li>Does NOT initiate movement — it refines it. Damage → <strong>ataxia</strong> (uncoordinated, staggering gait), intention tremor, dysmetria</li>
+      </ul>
+
+      <h4>Limbic System</h4>
+      <p>A group of interconnected structures on the inner edge of the cerebral hemispheres involved in emotion, memory, and survival behaviors:</p>
+      <ul>
+        <li><strong>Hippocampus:</strong> Converts short-term memory to long-term memory; spatial navigation. Damaged early in Alzheimer's disease → memory loss</li>
+        <li><strong>Amygdala:</strong> Processes emotions especially fear and aggression; emotional memories; triggers fight-or-flight. Overactive in PTSD/anxiety</li>
+        <li><strong>Cingulate gyrus:</strong> Emotion processing; links limbic system to motor cortex; pain perception</li>
+        <li><strong>Fornix:</strong> Main output pathway of hippocampus</li>
+        <li><strong>Olfactory bulbs:</strong> The only sensory system that bypasses the thalamus and connects directly to the limbic system (explains why smells evoke strong emotional memories)</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="concept-group">
+    <div class="concept-header" onclick="toggleConcept(this)">
+      <div class="concept-header-left"><span class="concept-num">9.10</span><span class="concept-name">Spinal Cord — Anatomy, Tracts & Reflexes</span></div>
+      <span class="concept-arrow">▾</span>
+    </div>
+    <div class="concept-body">
+      <p>The spinal cord extends from the foramen magnum (base of skull) to approximately <strong>L1–L2</strong> (first/second lumbar vertebrae) where it tapers into the <strong>conus medullaris</strong>. The spinal cord is ~45 cm long and ~1.5 cm in diameter.</p>
+      <h4>Vertebral Segments & Nerve Roots</h4>
+      <ul>
+        <li><strong>8 cervical (C1–C8):</strong> Serve head, neck, arms, diaphragm (C3–C5 → "C3,4,5 keeps the diaphragm alive")</li>
+        <li><strong>12 thoracic (T1–T12):</strong> Serve chest, upper abdomen; preganglionic sympathetic neurons</li>
+        <li><strong>5 lumbar (L1–L5):</strong> Serve lower abdomen, thigh, leg</li>
+        <li><strong>5 sacral (S1–S5):</strong> Serve buttocks, genitals, bladder, lower leg; parasympathetic neurons</li>
+        <li><strong>1 coccygeal:</strong> Very small; serves coccyx area</li>
+        <li>Below L2, nerve roots continue downward as the <strong>cauda equina</strong> ("horse's tail")</li>
+      </ul>
+      <h4>Cross-Sectional Anatomy</h4>
+      <table class="data-table">
+        <thead><tr><th>Structure</th><th>Description</th><th>Contents</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Gray matter (H-shape / butterfly)</strong></td><td>Surrounds central canal; contains unmyelinated neurons</td><td>Cell bodies of interneurons and motor neurons; synapses<br>Dorsal horn: sensory input processing<br>Ventral horn: motor neuron cell bodies<br>Lateral horn (T1–L2, S2–S4): autonomic preganglionic neurons</td></tr>
+          <tr><td><strong>White matter</strong></td><td>Surrounds gray matter; organized into columns (funiculi)</td><td>Myelinated axon tracts — ascending (sensory) and descending (motor)</td></tr>
+          <tr><td><strong>Central canal</strong></td><td>Tiny channel running length of cord</td><td>Filled with CSF; continuous with 4th ventricle</td></tr>
+          <tr><td><strong>Dorsal root</strong></td><td>Posterior nerve root entering spinal cord</td><td>Afferent (sensory) axons only; carries sensory signals INTO spinal cord</td></tr>
+          <tr><td><strong>Dorsal root ganglion</strong></td><td>Swelling on dorsal root</td><td>Cell bodies of sensory neurons (unipolar)</td></tr>
+          <tr><td><strong>Ventral root</strong></td><td>Anterior nerve root exiting spinal cord</td><td>Efferent (motor) axons only; carries motor commands OUT of spinal cord</td></tr>
+          <tr><td><strong>Spinal nerve</strong></td><td>Formed by union of dorsal and ventral roots</td><td>Mixed nerve (both sensory and motor); 31 pairs total</td></tr>
+        </tbody>
+      </table>
+
+      <h4>Major Ascending (Sensory) Tracts</h4>
+      <table class="data-table">
+        <thead><tr><th>Tract</th><th>Information Carried</th><th>Path</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Spinothalamic tract</strong></td><td>Pain, temperature, crude touch, pressure</td><td>Crosses (decussates) in spinal cord → thalamus → somatosensory cortex</td></tr>
+          <tr><td><strong>Dorsal column–medial lemniscal pathway</strong></td><td>Fine touch, vibration, proprioception, two-point discrimination</td><td>Stays ipsilateral in spinal cord → crosses in medulla → thalamus → somatosensory cortex</td></tr>
+          <tr><td><strong>Spinocerebellar tracts</strong></td><td>Unconscious proprioception (muscle/joint position)</td><td>To cerebellum for coordination; does NOT cross</td></tr>
+        </tbody>
+      </table>
+
+      <h4>Major Descending (Motor) Tracts</h4>
+      <table class="data-table">
+        <thead><tr><th>Tract</th><th>Function</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Corticospinal (pyramidal) tracts</strong></td><td>Voluntary, precise, skilled movements; crosses in medulla (decussation of pyramids) → controls contralateral side of body</td></tr>
+          <tr><td><strong>Rubrospinal tract</strong></td><td>Muscle tone and limb movement (from red nucleus in midbrain)</td></tr>
+          <tr><td><strong>Reticulospinal tract</strong></td><td>Muscle tone, spinal reflexes, autonomic functions</td></tr>
+          <tr><td><strong>Vestibulospinal tract</strong></td><td>Balance and posture; head/eye movement coordination</td></tr>
+        </tbody>
+      </table>
+      <div class="hbox hbox-blue"><strong>Clinical: Upper Motor Neuron vs. Lower Motor Neuron Lesions</strong><br>
+      <strong>Upper MN lesion</strong> (damage to corticospinal tract): spastic paralysis, hyperreflexia, Babinski sign positive, no muscle atrophy immediately. Example: stroke, MS.<br>
+      <strong>Lower MN lesion</strong> (damage to ventral horn/motor neurons/spinal nerve): flaccid paralysis, hyporeflexia/areflexia, muscle atrophy, fasciculations. Example: polio, ALS, herniated disc.</div>
+
+      <h4>Spinal Reflexes & The Reflex Arc</h4>
+      <p>A <strong>reflex</strong> is an automatic, involuntary, rapid motor response to a stimulus. It occurs entirely within the spinal cord — the brain is informed AFTER the fact (which is why you pull your hand away BEFORE you feel pain).</p>
+      <p><strong>5 components of a reflex arc:</strong></p>
+      <div class="steps">
+        <div class="step"><strong>Receptor:</strong> Detects the stimulus (e.g., stretch receptor in muscle, pain receptor in skin)</div>
+        <div class="step"><strong>Sensory neuron (afferent):</strong> Carries impulse from receptor to spinal cord via dorsal root</div>
+        <div class="step"><strong>Integration center:</strong> Interneuron(s) in the spinal cord gray matter that process the signal and determine the response</div>
+        <div class="step"><strong>Motor neuron (efferent):</strong> Carries impulse from spinal cord to effector via ventral root</div>
+        <div class="step"><strong>Effector:</strong> Muscle contracts or gland secretes in response</div>
+      </div>
+      <table class="data-table" style="margin-top:10px;">
+        <thead><tr><th>Reflex</th><th>Type</th><th>Stimulus</th><th>Response</th><th>Clinical Use</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Knee-jerk (patellar) reflex</strong></td><td>Stretch reflex (monosynaptic)</td><td>Tap patellar tendon → stretches quadriceps</td><td>Quadriceps contracts → leg extends</td><td>Tests L3–L4 spinal segments; lost in lower MN disease</td></tr>
+          <tr><td><strong>Withdrawal (flexor) reflex</strong></td><td>Polysynaptic</td><td>Painful stimulus to skin/foot</td><td>Flexors contract (withdraw); extensors relax</td><td>Protective; involves crossed extensor reflex to maintain balance</td></tr>
+          <tr><td><strong>Crossed extensor reflex</strong></td><td>Polysynaptic</td><td>Painful stimulus to one leg</td><td>That leg flexes AND opposite leg extends to bear weight</td><td>Maintains balance during withdrawal</td></tr>
+          <tr><td><strong>Babinski reflex</strong></td><td>Cutaneous</td><td>Stroke lateral plantar surface of foot</td><td>Normal (adult): toes flex downward. Abnormal: toes fan upward (Babinski sign)</td><td>Positive Babinski = upper MN damage (normal in infants under 12–18 months)</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════ PNS & ANS ══════════════════════════════ -->
+<div id="panel-pns" class="panel">
+  <div class="section-label">Deep Dive · Section 4</div>
+  <div class="section-title">PNS — Peripheral & Autonomic Nervous Systems</div>
+
+  <div class="concept-group">
+    <div class="concept-header" onclick="toggleConcept(this)">
+      <div class="concept-header-left"><span class="concept-num">9.11</span><span class="concept-name">Cranial Nerves — All 12 Pairs</span></div>
+      <span class="concept-arrow">▾</span>
+    </div>
+    <div class="concept-body">
+      <p>There are <strong>12 pairs</strong> of cranial nerves that arise from the brain (mostly brainstem). They are numbered with Roman numerals I–XII. They may be purely sensory, purely motor, or mixed.</p>
+      <div class="hbox hbox-yellow"><strong>Mnemonic — Names:</strong> "On Old Olympus' Towering Top, A Finn And German Viewed Some Hops"<br>
+      (Olfactory, Optic, Oculomotor, Trochlear, Trigeminal, Abducens, Facial, Acoustic/Vestibulocochlear, Glossopharyngeal, Vagus, Spinal Accessory, Hypoglossal)</div>
+      <table class="data-table">
+        <thead><tr><th>Number</th><th>Name</th><th>Type</th><th>Primary Function</th></tr></thead>
+        <tbody>
+          <tr><td>I</td><td>Olfactory</td><td>Sensory</td><td>Smell; only CN that does NOT pass through thalamus</td></tr>
+          <tr><td>II</td><td>Optic</td><td>Sensory</td><td>Vision; forms the optic chiasm</td></tr>
+          <tr><td>III</td><td>Oculomotor</td><td>Motor (+ parasympathetic)</td><td>Most eye movements; pupil constriction; eyelid elevation</td></tr>
+          <tr><td>IV</td><td>Trochlear</td><td>Motor</td><td>Superior oblique eye muscle (down & inward gaze); smallest CN</td></tr>
+          <tr><td>V</td><td>Trigeminal</td><td>Mixed</td><td>Sensation of face/scalp/cornea; mastication (chewing muscles); largest CN</td></tr>
+          <tr><td>VI</td><td>Abducens</td><td>Motor</td><td>Lateral rectus eye muscle (abduction/outward gaze)</td></tr>
+          <tr><td>VII</td><td>Facial</td><td>Mixed</td><td>Facial expressions; taste (anterior 2/3 tongue); salivary/lacrimal glands</td></tr>
+          <tr><td>VIII</td><td>Vestibulocochlear</td><td>Sensory</td><td>Hearing (cochlear branch) and equilibrium/balance (vestibular branch)</td></tr>
+          <tr><td>IX</td><td>Glossopharyngeal</td><td>Mixed</td><td>Taste/sensation posterior 1/3 tongue; swallowing; carotid body/sinus monitoring; parotid gland</td></tr>
+          <tr><td>X</td><td>Vagus</td><td>Mixed (mostly parasympathetic)</td><td>Most widespread CN: heart, lungs, most abdominal organs; speaking, swallowing; major parasympathetic supply</td></tr>
+          <tr><td>XI</td><td>Accessory (Spinal)</td><td>Motor</td><td>Sternocleidomastoid and trapezius muscles (head/shoulder movement)</td></tr>
+          <tr><td>XII</td><td>Hypoglossal</td><td>Motor</td><td>Tongue movements (speaking, chewing, swallowing)</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="concept-group">
+    <div class="concept-header" onclick="toggleConcept(this)">
+      <div class="concept-header-left"><span class="concept-num">9.12</span><span class="concept-name">Autonomic Nervous System — Complete Comparison</span></div>
+      <span class="concept-arrow">▾</span>
+    </div>
+    <div class="concept-body">
+      <p>The ANS controls involuntary/visceral functions — cardiac muscle, smooth muscle, and glands. It operates largely below the level of consciousness. Most organs receive <strong>dual innervation</strong> (both sympathetic and parasympathetic), with opposing effects that allow fine-tuned regulation.</p>
+      <h4>Structural Differences</h4>
+      <table class="data-table">
+        <thead><tr><th>Feature</th><th>Sympathetic</th><th>Parasympathetic</th></tr></thead>
+        <tbody>
+          <tr><td>Origin</td><td>Thoracolumbar: T1–L2 spinal cord</td><td>Craniosacral: brainstem (CN III, VII, IX, X) + S2–S4</td></tr>
+          <tr><td>Preganglionic neuron</td><td>Short (cell body in lateral horn T1–L2)</td><td>Long (cell body in brainstem or sacral cord)</td></tr>
+          <tr><td>Postganglionic neuron</td><td>Long (ganglion near spinal cord)</td><td>Short (ganglion near/in target organ)</td></tr>
+          <tr><td>Ganglia location</td><td>Paravertebral chain ganglia (sympathetic trunk) OR prevertebral ganglia (celiac, mesenteric)</td><td>Terminal ganglia (in or near target organ)</td></tr>
+          <tr><td>Divergence</td><td>High (1 preganglionic → 20+ postganglionic) → widespread response</td><td>Low (1:1 or 1:few) → localized response</td></tr>
+          <tr><td>Preganglionic NT</td><td>Acetylcholine (ACh) → nicotinic receptors</td><td>Acetylcholine (ACh) → nicotinic receptors</td></tr>
+          <tr><td>Postganglionic NT</td><td>Norepinephrine (NE) → adrenergic receptors (α and β)</td><td>Acetylcholine (ACh) → muscarinic receptors</td></tr>
+          <tr><td>Special case</td><td>Adrenal medulla directly innervated by preganglionic → releases epinephrine/NE into blood</td><td>Sweat glands receive sympathetic cholinergic (ACh) innervation — exception</td></tr>
+        </tbody>
+      </table>
+
+      <h4>Functional Effects — Organ by Organ</h4>
+      <table class="data-table">
+        <thead><tr><th>Target Organ</th><th>Sympathetic Effect</th><th>Parasympathetic Effect</th></tr></thead>
+        <tbody>
+          <tr><td>Heart rate</td><td>↑ Increases (positive chronotropy)</td><td>↓ Decreases (negative chronotropy)</td></tr>
+          <tr><td>Stroke volume</td><td>↑ Increases (positive inotropy)</td><td>Slight decrease</td></tr>
+          <tr><td>Blood vessels (most)</td><td>Constriction (vasoconstriction) → ↑ BP</td><td>Little effect (no innervation on most)</td></tr>
+          <tr><td>Coronary arteries</td><td>Dilation (more blood to heart)</td><td>Constriction</td></tr>
+          <tr><td>Bronchi (lungs)</td><td>Dilation → ↑ airflow (bronchodilation)</td><td>Constriction → ↓ airflow (bronchoconstriction)</td></tr>
+          <tr><td>Digestive tract</td><td>↓ Motility & secretion; sphincters contract</td><td>↑ Motility & secretion; sphincters relax</td></tr>
+          <tr><td>Liver</td><td>Glycogenolysis → ↑ blood glucose</td><td>Glycogen synthesis</td></tr>
+          <tr><td>Urinary bladder</td><td>Detrusor relaxes; sphincter contracts → urinary retention</td><td>Detrusor contracts; sphincter relaxes → urination</td></tr>
+          <tr><td>Pupils</td><td>Dilation (mydriasis) — for more light</td><td>Constriction (miosis)</td></tr>
+          <tr><td>Sweat glands</td><td>Increased sweating (cholinergic sympathetic)</td><td>No effect</td></tr>
+          <tr><td>Adipose tissue</td><td>Lipolysis (fat breakdown → energy)</td><td>No significant effect</td></tr>
+          <tr><td>Adrenal medulla</td><td>Releases epinephrine & NE into bloodstream</td><td>No innervation</td></tr>
+          <tr><td>Reproductive organs</td><td>Ejaculation (emission)</td><td>Erection/engorgement</td></tr>
+          <tr><td>Skin (arrector pili)</td><td>Contraction → goosebumps</td><td>No significant effect</td></tr>
+        </tbody>
+      </table>
+      <div class="hbox hbox-purple"><strong>Mnemonic for sympathetic vs. parasympathetic:</strong><br>
+      Sympathetic = running from a bear: heart pounds, pupils wide, blood to muscles, airways open, digestion off<br>
+      Parasympathetic = lying after a meal: heart slows, pupils small, digestion running, airways narrow, bladder ready</div>
+      <div class="hbox hbox-green"><strong>Adrenergic Receptors (Sympathetic):</strong><br>
+      Alpha-1 (α₁): vasoconstriction, pupil dilation, GI relaxation<br>
+      Alpha-2 (α₂): inhibits NE release (presynaptic feedback)<br>
+      Beta-1 (β₁): ↑ heart rate and contractility (mainly heart)<br>
+      Beta-2 (β₂): bronchodilation, vasodilation, glycogenolysis (mainly lungs, blood vessels)<br>
+      Beta-blockers (e.g., propranolol) block β₁ → slow heart rate → used for hypertension, angina</div>
+    </div>
+  </div>
+
+  <div class="concept-group">
+    <div class="concept-header" onclick="toggleConcept(this)">
+      <div class="concept-header-left"><span class="concept-num">9.13</span><span class="concept-name">Clinical Disorders of the Nervous System</span></div>
+      <span class="concept-arrow">▾</span>
+    </div>
+    <div class="concept-body">
+      <table class="data-table">
+        <thead><tr><th>Disorder</th><th>Cause/Mechanism</th><th>Key Symptoms</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Multiple Sclerosis (MS)</strong></td><td>Autoimmune destruction of oligodendrocytes and myelin in CNS</td><td>Vision problems, weakness, coordination loss, sensory deficits, fatigue; relapsing-remitting course</td></tr>
+          <tr><td><strong>Parkinson's Disease</strong></td><td>Loss of dopaminergic neurons in substantia nigra → inadequate dopamine in basal ganglia circuits</td><td>Resting tremor ("pill-rolling"), rigidity, bradykinesia (slow movement), shuffling gait, postural instability</td></tr>
+          <tr><td><strong>Alzheimer's Disease</strong></td><td>Accumulation of amyloid-beta plaques and neurofibrillary tangles (tau protein); hippocampus and cortex affected</td><td>Progressive memory loss (especially short-term), confusion, personality changes, eventually all cognitive functions</td></tr>
+          <tr><td><strong>ALS (Lou Gehrig's Disease)</strong></td><td>Progressive degeneration of both upper and lower motor neurons</td><td>Muscle weakness, atrophy, spasticity, paralysis; eventually respiratory failure; no sensory loss</td></tr>
+          <tr><td><strong>Epilepsy</strong></td><td>Abnormal, synchronized neuronal firing; can be focal or generalized</td><td>Seizures ranging from brief lapses (absence) to full tonic-clonic convulsions</td></tr>
+          <tr><td><strong>Meningitis</strong></td><td>Bacterial or viral infection/inflammation of meninges</td><td>Severe headache, stiff neck (nuchal rigidity), fever, photophobia; bacterial form can be fatal</td></tr>
+          <tr><td><strong>Guillain-Barré Syndrome</strong></td><td>Autoimmune attack on Schwann cells/myelin of PNS; often follows infection</td><td>Ascending weakness/paralysis starting in legs, may paralyze respiratory muscles; usually reversible</td></tr>
+          <tr><td><strong>Myasthenia Gravis</strong></td><td>Autoantibodies destroy nicotinic ACh receptors at NMJ → impaired neuromuscular transmission</td><td>Progressive muscle weakness especially with repeated use; drooping eyelids (ptosis); treatment: AChE inhibitors</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════ FLASHCARDS ══════════════════════════════ -->
+<div id="panel-vocab" class="panel">
+  <div class="section-label">Vocabulary Builder</div>
+  <div class="section-title">50 Flashcards — Chapter 9</div>
+  <p style="color:var(--muted);font-size:13px;margin-bottom:20px;">Click the card to flip. Use arrow buttons or keyboard ← → to navigate.</p>
+  <div class="fc-wrap" id="fc-wrap">
+    <div class="fc-inner" id="fc-inner" onclick="flipCard()">
+      <div class="fc-front">
+        <div class="fc-hint">CLICK TO REVEAL DEFINITION</div>
+        <div class="fc-cat" id="fc-cat">—</div>
+        <div class="fc-term" id="fc-term">Loading...</div>
+      </div>
+      <div class="fc-back">
+        <div class="fc-hint">DEFINITION</div>
+        <div class="fc-def" id="fc-def">—</div>
+      </div>
+    </div>
+  </div>
+  <div class="fc-nav">
+    <button class="fc-btn" onclick="prevCard()">← Prev</button>
+    <span class="fc-ctr" id="fc-ctr">1 / 50</span>
+    <button class="fc-btn" onclick="nextCard()">Next →</button>
+  </div>
+  <div style="margin-top:16px;text-align:center;">
+    <button class="btn-outline" onclick="shuffleCards()" style="margin-right:8px;">🔀 Shuffle</button>
+    <button class="btn-outline" onclick="resetCards()">↺ Reset</button>
+  </div>
+</div>
+
+<!-- ══════════════════════════════ QUIZ ══════════════════════════════ -->
+<div id="panel-quiz" class="panel">
+  <div class="section-label">Self-Assessment · 40 Questions</div>
+  <div class="section-title">Chapter 9 Comprehensive Quiz</div>
+  <div class="quiz-progress">
+    <div class="pb-wrap"><div class="pb-fill" id="q-pb" style="width:0%"></div></div>
+    <span class="pb-text" id="q-pt">0 / 40</span>
+  </div>
+  <div class="quiz-card" id="quiz-card">
+    <div class="q-cat" id="q-cat">—</div>
+    <div class="q-text" id="q-text">—</div>
+    <div class="q-opts" id="q-opts"></div>
+    <div class="q-fb" id="q-fb"></div>
+  </div>
+  <div class="quiz-nav">
+    <div class="score-disp" id="q-score">Score: 0 / 0</div>
+    <button class="btn" id="q-next" onclick="nextQ()" disabled>Next →</button>
+  </div>
+</div>
+
+<!-- ══════════════════════════════ AI TUTOR ══════════════════════════════ -->
+<div id="panel-tutor" class="panel">
+  <div class="section-label">AI-Powered</div>
+  <div class="section-title">NeuroTutor — Ask Anything</div>
+  <p style="color:var(--muted);font-size:13px;margin-bottom:18px;">Ask anything about Chapter 9 — from basic definitions to complex mechanisms. Great for test prep.</p>
+  <div class="tutor-container">
+    <div class="tutor-hdr">
+      <div class="tdot"></div>
+      <div class="tname">NeuroTutor</div>
+      <div class="tsub">Ch. 9 · Comprehensive A&P</div>
+    </div>
+    <div class="tutor-msgs" id="t-msgs">
+      <div class="msg ai">
+        <div class="mavatar">🧠</div>
+        <div class="mbubble">Hi! I'm your Chapter 9 comprehensive tutor. I have detailed knowledge of all topics — neuron anatomy, action potentials, glial cells, brain regions, spinal cord tracts, reflexes, the ANS, neurotransmitters, and clinical disorders. What would you like to master?</div>
+      </div>
+    </div>
+    <div class="quick-prompts">
+      <button class="qbtn" onclick="sendQ('Walk me through the steps of an action potential in detail')">Action potential steps</button>
+      <button class="qbtn" onclick="sendQ('Compare all 5 types of CNS glial cells')">CNS glial cells</button>
+      <button class="qbtn" onclick="sendQ('Explain sympathetic vs parasympathetic including neurotransmitters and receptors')">Symp vs Parasymp</button>
+      <button class="qbtn" onclick="sendQ('What are all the spinal cord tracts and what do they carry?')">Spinal tracts</button>
+      <button class="qbtn" onclick="sendQ('Explain the 12 cranial nerves and their functions')">Cranial nerves</button>
+      <button class="qbtn" onclick="sendQ('What clinical diseases relate to Chapter 9 nervous system topics?')">Clinical disorders</button>
+    </div>
+    <div class="tutor-input-area">
+      <textarea class="tinput" id="t-input" placeholder="Ask a question..." onkeydown="handleKey(event)"></textarea>
+      <button class="tsend" id="t-send" onclick="sendTutor()">Send</button>
+    </div>
+  </div>
+</div>
+
+</div><!-- /content -->
+
+<script>
+// ─── TABS ───
+function showTab(id, btn) {
+  document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+  document.getElementById('panel-'+id).classList.add('active');
+  if(btn) btn.classList.add('active');
+}
+
+// ─── ACCORDION ───
+function toggleConcept(hdr) {
+  const body = hdr.nextElementSibling;
+  const isOpen = hdr.classList.contains('open');
+  document.querySelectorAll('.concept-header').forEach(h=>{h.classList.remove('open');h.nextElementSibling.classList.remove('open');});
+  if(!isOpen){hdr.classList.add('open');body.classList.add('open');}
+}
+
+// ─── FLASHCARDS ───
+const cards = [
+  {t:"Neuron",c:"Fundamentals",d:"An excitable cell specialized to generate and transmit electrical impulses (action potentials). Composed of dendrites, cell body (soma), and axon. Most neurons are amitotic after early development."},
+  {t:"Axon Hillock",c:"Neuron Anatomy",d:"The cone-shaped junction between the cell body and axon. Has the highest density of voltage-gated Na⁺ channels in the neuron — this is where action potentials are initiated (the 'trigger zone')."},
+  {t:"Myelin Sheath",c:"Neuron Anatomy",d:"Multiple layers of glial cell membrane wrapped tightly around an axon. Acts as an electrical insulator. Speeds up nerve conduction via saltatory conduction. Formed by Schwann cells (PNS) or oligodendrocytes (CNS)."},
+  {t:"Nodes of Ranvier",c:"Neuron Anatomy",d:"Gaps in the myelin sheath spaced ~1–2 mm apart where the axon is exposed. Action potentials occur ONLY at these nodes in myelinated fibers, allowing impulses to 'jump' (saltatory conduction)."},
+  {t:"Saltatory Conduction",c:"Physiology",d:"The leaping of action potentials from node to node along a myelinated axon. Much faster and more energy-efficient than continuous conduction in unmyelinated fibers. Speed up to 120 m/s vs. 0.5–2 m/s unmyelinated."},
+  {t:"Resting Membrane Potential",c:"Physiology",d:"The electrical charge difference across an undisturbed neuron membrane, approximately −70 mV (inside negative). Maintained by the Na⁺/K⁺ ATPase pump (3 Na⁺ out / 2 K⁺ in) and differential membrane permeability."},
+  {t:"Threshold",c:"Physiology",d:"The critical membrane potential (approximately −55 mV) that must be reached to trigger an action potential. Once reached, depolarization proceeds in an all-or-nothing manner regardless of stimulus strength."},
+  {t:"Depolarization",c:"Physiology",d:"The phase of an action potential where voltage-gated Na⁺ channels open and Na⁺ rushes into the cell, making the inside positive (to +30 mV). The rising phase of the action potential spike."},
+  {t:"Repolarization",c:"Physiology",d:"The phase of an action potential where voltage-gated K⁺ channels open and K⁺ flows out of the cell, restoring the negative interior. Na⁺ channels close (inactivate) during this phase."},
+  {t:"Absolute Refractory Period",c:"Physiology",d:"The period during an action potential when NO additional action potential can fire regardless of stimulus strength, because Na⁺ channels are either open or in an inactivated state. Ensures unidirectional propagation."},
+  {t:"Relative Refractory Period",c:"Physiology",d:"The period following an action potential (during hyperpolarization) when K⁺ channels are still open. A stronger-than-normal stimulus CAN fire another action potential during this window."},
+  {t:"All-or-Nothing Principle",c:"Physiology",d:"A neuron either fires a complete, full-strength action potential or does not fire at all — there is no partial response. Stimulus intensity is encoded by the FREQUENCY of action potentials, not by their size."},
+  {t:"Graded Potential",c:"Physiology",d:"A local, variable-strength change in membrane potential that decreases with distance. Occurs in dendrites and cell body. Used to determine whether threshold will be reached at the axon hillock."},
+  {t:"Synapse",c:"Transmission",d:"The junction between two neurons (or neuron and effector) where chemical neurotransmission occurs. Consists of presynaptic terminal, synaptic cleft (~20–40 nm), and postsynaptic membrane."},
+  {t:"Synaptic Vesicles",c:"Transmission",d:"Membrane-bound sacs in the presynaptic terminal that store neurotransmitters. Released by exocytosis when Ca²⁺ enters the terminal following an action potential."},
+  {t:"Neurotransmitter",c:"Transmission",d:"Chemical messengers released from synaptic vesicles that cross the synaptic cleft and bind to specific receptors on the postsynaptic membrane to produce excitatory or inhibitory effects."},
+  {t:"EPSP",c:"Transmission",d:"Excitatory Postsynaptic Potential. A graded depolarization of the postsynaptic membrane (Na⁺ flows in) that moves the membrane potential TOWARD threshold, increasing the likelihood of an action potential."},
+  {t:"IPSP",c:"Transmission",d:"Inhibitory Postsynaptic Potential. A graded hyperpolarization of the postsynaptic membrane (K⁺ out or Cl⁻ in) that moves the membrane potential AWAY from threshold, decreasing the likelihood of an action potential."},
+  {t:"Temporal Summation",c:"Transmission",d:"The addition of EPSPs from a SINGLE presynaptic neuron that fires rapidly in succession. The second EPSP arrives before the first has faded, and they combine to push the membrane closer to threshold."},
+  {t:"Spatial Summation",c:"Transmission",d:"The addition of EPSPs from MULTIPLE presynaptic neurons firing simultaneously onto the same postsynaptic neuron. Their combined effect may reach threshold and trigger an action potential."},
+  {t:"Acetylcholine (ACh)",c:"Neurotransmitters",d:"Major neurotransmitter at neuromuscular junctions, autonomic ganglia, and parasympathetic targets. Broken down by acetylcholinesterase (AChE). Blocked by nerve agents; insufficient in Alzheimer's."},
+  {t:"Dopamine",c:"Neurotransmitters",d:"Neurotransmitter produced in the substantia nigra; involved in reward, movement, and motivation. Depleted in Parkinson's disease. Excess activity associated with schizophrenia. Blocked by some antipsychotics."},
+  {t:"Norepinephrine (NE)",c:"Neurotransmitters",d:"Post-ganglionic sympathetic neurotransmitter; also produced in the locus coeruleus. Increases alertness, heart rate. Low levels linked to depression. SSNRIs increase its availability."},
+  {t:"GABA",c:"Neurotransmitters",d:"Gamma-aminobutyric acid — the most common INHIBITORY neurotransmitter in the CNS. Hyperpolarizes neurons. Reduced GABA → anxiety, seizures. Enhanced by benzodiazepines and alcohol."},
+  {t:"Glutamate",c:"Neurotransmitters",d:"The most common EXCITATORY neurotransmitter in the CNS. Critical for long-term potentiation (memory). Excess release during stroke or injury causes excitotoxicity and neuron death."},
+  {t:"Astrocytes",c:"CNS Glia",d:"Star-shaped CNS glial cells (most abundant). Form the blood-brain barrier; regulate extracellular ions and neurotransmitters; provide metabolic support to neurons; form glial scars after injury."},
+  {t:"Oligodendrocytes",c:"CNS Glia",d:"CNS glial cells that form myelin sheaths around axons. One oligodendrocyte can myelinate up to 50 axon segments. Destroyed in Multiple Sclerosis → slowed/blocked conduction."},
+  {t:"Microglial Cells",c:"CNS Glia",d:"Smallest CNS glial cells; derived from monocytes (immune lineage). Phagocytize pathogens, dead neurons, and cellular debris. The brain's primary immune defense. Activated in Alzheimer's and TBI."},
+  {t:"Ependymal Cells",c:"CNS Glia",d:"Ciliated cuboidal cells lining brain ventricles and spinal cord central canal. Produce cerebrospinal fluid (CSF) at the choroid plexus. Cilia help circulate CSF."},
+  {t:"Schwann Cells",c:"PNS Glia",d:"PNS glial cells that form myelin around peripheral axons (one cell = one segment of one axon). The neurilemma (outer layer) is ESSENTIAL for peripheral nerve regeneration after injury."},
+  {t:"Meninges",c:"CNS Protection",d:"Three connective tissue layers protecting the brain and spinal cord. From outer to inner: dura mater (tough), arachnoid mater (web-like), pia mater (delicate, adheres to surface)."},
+  {t:"Cerebrospinal Fluid (CSF)",c:"CNS Protection",d:"Clear fluid produced by choroid plexus ependymal cells (~500 mL/day). Cushions CNS from trauma; provides buoyancy; removes metabolic waste. Circulates through ventricles and subarachnoid space."},
+  {t:"Blood-Brain Barrier",c:"CNS Protection",d:"Selective barrier formed by tight junctions between capillary endothelial cells and astrocyte end-feet. Allows lipid-soluble substances (O₂, CO₂, glucose) but blocks most large molecules and pathogens."},
+  {t:"Cerebral Cortex",c:"Brain",d:"The outer gray matter layer of the cerebrum (2–4 mm thick); folded into gyri (ridges) and sulci (grooves). Site of conscious thought, voluntary movement, sensory processing, language, and memory."},
+  {t:"Corpus Callosum",c:"Brain",d:"A broad band of ~200 million myelinated axons connecting the left and right cerebral hemispheres. Allows communication and coordination between the two hemispheres."},
+  {t:"Thalamus",c:"Brain",d:"The brain's 'relay station' in the diencephalon. ALL sensory signals except smell pass through the thalamus before reaching the cerebral cortex. Also involved in arousal and consciousness."},
+  {t:"Hypothalamus",c:"Brain",d:"Part of diencephalon. Master homeostasis regulator: controls body temperature, hunger, thirst, sleep cycles, water balance (ADH), and the pituitary gland. Connects nervous and endocrine systems."},
+  {t:"Medulla Oblongata",c:"Brainstem",d:"Lowest brainstem region. Contains vital autonomic centers: cardiac center (heart rate/rhythm), vasomotor center (blood pressure), respiratory center (breathing rhythm). Site of motor tract decussation."},
+  {t:"Cerebellum",c:"Brain",d:"Brain region posterior to brainstem. Coordinates smooth, precise voluntary movements; maintains balance and posture; involved in motor learning. Damage → ataxia (uncoordinated movement)."},
+  {t:"Limbic System",c:"Brain",d:"Functional brain circuit including hippocampus, amygdala, and cingulate gyrus. Controls emotion, motivation, and memory consolidation. Hippocampus: memory. Amygdala: fear/aggression."},
+  {t:"Ascending Tracts",c:"Spinal Cord",d:"White matter pathways carrying SENSORY (afferent) information UPWARD from the body to the brain. Example: spinothalamic tract (pain/temperature) and dorsal columns (fine touch/proprioception)."},
+  {t:"Descending Tracts",c:"Spinal Cord",d:"White matter pathways carrying MOTOR (efferent) commands DOWNWARD from the brain to muscles and glands. Example: corticospinal tract for voluntary movement. Cross at medulla (decussation)."},
+  {t:"Reflex Arc",c:"Spinal Cord",d:"5-component neural pathway for automatic reflexes: Receptor → Sensory neuron → Integration center (spinal cord) → Motor neuron → Effector. Bypasses conscious brain control."},
+  {t:"Dorsal Root Ganglion",c:"Spinal Cord",d:"A swelling on the dorsal (sensory) root of a spinal nerve containing the cell bodies of unipolar sensory neurons. Located outside the spinal cord in the PNS."},
+  {t:"Cauda Equina",c:"Spinal Cord",d:"The collection of lumbar, sacral, and coccygeal nerve roots that extend below the conus medullaris (end of spinal cord at L1–L2). Resembles a horse's tail. Compression causes lower limb/bladder symptoms."},
+  {t:"Somatic Nervous System",c:"PNS",d:"Division of the PNS controlling voluntary actions via skeletal muscle. Includes 12 cranial nerve pairs and 31 spinal nerve pairs. Both sensory (afferent) and motor (efferent) neurons."},
+  {t:"Sympathetic Division",c:"ANS",d:"'Fight-or-flight' branch of ANS. Origin: T1–L2 (thoracolumbar). Short preganglionic (ACh → nicotinic), long postganglionic (NE → adrenergic receptors). Increases HR, dilates pupils/airways, inhibits digestion."},
+  {t:"Parasympathetic Division",c:"ANS",d:"'Rest-and-digest' branch of ANS. Origin: brainstem + S2–S4 (craniosacral). Long preganglionic (ACh), short postganglionic (ACh → muscarinic receptors). Decreases HR, promotes digestion, constricts pupils."},
+  {t:"Multiple Sclerosis (MS)",c:"Clinical",d:"Autoimmune disease where the immune system attacks oligodendrocytes and myelin in the CNS. Causes demyelination → slowed or blocked nerve conduction → vision loss, weakness, coordination problems."},
+  {t:"Parkinson's Disease",c:"Clinical",d:"Progressive loss of dopaminergic neurons in the substantia nigra → dopamine deficiency in basal ganglia. Symptoms: resting tremor, rigidity, bradykinesia (slow movement), shuffling gait. Treatment: levodopa."},
+];
+
+let fcIdx=0, fcOrder=[...Array(cards.length).keys()];
+function renderFC(){
+  const c=cards[fcOrder[fcIdx]];
+  document.getElementById('fc-term').textContent=c.t;
+  document.getElementById('fc-def').textContent=c.d;
+  document.getElementById('fc-cat').textContent=c.c;
+  document.getElementById('fc-ctr').textContent=(fcIdx+1)+' / '+cards.length;
+  document.getElementById('fc-inner').classList.remove('flipped');
+}
+function flipCard(){document.getElementById('fc-inner').classList.toggle('flipped');}
+function nextCard(){fcIdx=(fcIdx+1)%cards.length;renderFC();}
+function prevCard(){fcIdx=(fcIdx-1+cards.length)%cards.length;renderFC();}
+function shuffleCards(){for(let i=fcOrder.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[fcOrder[i],fcOrder[j]]=[fcOrder[j],fcOrder[i]];}fcIdx=0;renderFC();}
+function resetCards(){fcOrder=[...Array(cards.length).keys()];fcIdx=0;renderFC();}
+document.addEventListener('keydown',e=>{
+  const vp=document.getElementById('panel-vocab');
+  if(!vp.classList.contains('active'))return;
+  if(e.key==='ArrowRight')nextCard();
+  if(e.key==='ArrowLeft')prevCard();
+  if(e.key===' '||e.key==='Enter'){e.preventDefault();flipCard();}
+});
+renderFC();
+
+// ─── QUIZ ───
+const Qs=[
+  {c:"Cell Biology",q:"A neuron's cell body is also called the:",o:["Axon hillock","Soma (perikaryon)","Telodendron","Bouton"],a:1,e:"The cell body is called the soma or perikaryon. It contains the nucleus and metabolic machinery for the neuron."},
+  {c:"Neuron Anatomy",q:"What is the primary role of dendrites?",o:["Transmit impulses to other neurons","Synthesize neurotransmitters","Receive incoming signals from other neurons","Form the myelin sheath"],a:2,e:"Dendrites receive incoming signals (graded potentials) and conduct them toward the cell body for integration."},
+  {c:"Neuron Classification",q:"A neuron that lies entirely within the CNS and connects sensory and motor neurons is called a(n):",o:["Afferent neuron","Unipolar neuron","Interneuron (association neuron)","Efferent neuron"],a:2,e:"Interneurons (association neurons) are found exclusively in the CNS and make up ~99% of all neurons. They process and route information between sensory and motor neurons."},
+  {c:"Neuron Classification",q:"Bipolar neurons are characteristically found in:",o:["Ventral horns of spinal cord","The retina, cochlea, and olfactory epithelium","Dorsal root ganglia","Autonomic ganglia"],a:1,e:"Bipolar neurons (one axon + one dendrite) are found in special sense organs: retina (vision), cochlea (hearing), and olfactory epithelium (smell)."},
+  {c:"CNS Glia",q:"Which CNS glial cells form the myelin sheath?",o:["Astrocytes","Schwann cells","Oligodendrocytes","Microglial cells"],a:2,e:"Oligodendrocytes form CNS myelin. One oligodendrocyte can myelinate up to 50 different axon segments. Schwann cells do the same job in the PNS."},
+  {c:"CNS Glia",q:"Which glial cells help form the blood-brain barrier and provide metabolic support to neurons?",o:["Ependymal cells","Microglial cells","Oligodendrocytes","Astrocytes"],a:3,e:"Astrocytes are star-shaped cells whose end-feet contact capillaries and neurons. They maintain the blood-brain barrier and regulate the chemical environment around neurons."},
+  {c:"CNS Glia",q:"Multiple Sclerosis is caused by immune destruction of which cells?",o:["Astrocytes","Oligodendrocytes","Microglial cells","Ependymal cells"],a:1,e:"MS involves immune-mediated destruction of oligodendrocytes and their myelin sheaths in the CNS, causing slowed or blocked nerve conduction."},
+  {c:"Physiology",q:"The resting membrane potential of a typical neuron is approximately:",o:["0 mV","−55 mV","−70 mV","+30 mV"],a:2,e:"Resting membrane potential is ~−70 mV. The inside is negative due to the Na⁺/K⁺ pump (3 Na⁺ out / 2 K⁺ in) and differential permeability."},
+  {c:"Physiology",q:"The Na⁺/K⁺ ATPase pump moves:",o:["2 Na⁺ out / 3 K⁺ in","3 Na⁺ in / 2 K⁺ out","3 Na⁺ out / 2 K⁺ in","Equal amounts of Na⁺ and K⁺ in both directions"],a:2,e:"The Na⁺/K⁺ pump exports 3 sodium ions and imports 2 potassium ions per ATP hydrolyzed, creating the ion gradients that underlie electrical signaling."},
+  {c:"Physiology",q:"During depolarization of an action potential, what happens?",o:["K⁺ rushes into the cell","Na⁺ rushes into the cell, making inside positive","Cl⁻ rushes out of the cell","The membrane potential stays at −70 mV"],a:1,e:"Depolarization: voltage-gated Na⁺ channels open → Na⁺ floods in → membrane potential rises to +30 mV. This is the rising phase of the action potential."},
+  {c:"Physiology",q:"The all-or-nothing principle states that:",o:["Every stimulus produces an action potential","Neurons always fire in pairs","An action potential is either full-strength or absent — no partial responses","Stronger stimuli produce bigger action potentials"],a:2,e:"Once threshold is reached, an action potential fires at full amplitude regardless of stimulus strength. Signal intensity is encoded by frequency (rate of firing), not by action potential size."},
+  {c:"Physiology",q:"During the absolute refractory period:",o:["A strong stimulus can cause a second action potential","No action potential can occur regardless of stimulus strength","The membrane is at resting potential","K⁺ channels are closed"],a:1,e:"During the absolute refractory period (depolarization + early repolarization), Na⁺ channels are either open or inactivated — NO action potential is possible, ensuring one-way propagation."},
+  {c:"Physiology",q:"Saltatory conduction occurs because:",o:["The axon has no myelin","Action potentials jump from node to node along myelinated fibers","All neurons are unmyelinated","Ca²⁺ ions carry the current"],a:1,e:"In myelinated axons, depolarization occurs only at nodes of Ranvier. The impulse 'leaps' node to node, dramatically increasing speed and energy efficiency."},
+  {c:"Transmission",q:"Which ion triggers synaptic vesicle exocytosis at the presynaptic terminal?",o:["Na⁺","K⁺","Ca²⁺","Cl⁻"],a:2,e:"When an action potential reaches the presynaptic terminal, voltage-gated Ca²⁺ channels open. Ca²⁺ influx triggers fusion of synaptic vesicles with the membrane, releasing neurotransmitters."},
+  {c:"Transmission",q:"An EPSP moves the postsynaptic membrane potential:",o:["More negative (hyperpolarization)","Closer to threshold (depolarization)","Has no effect","To exactly +30 mV"],a:1,e:"An EPSP (Excitatory Postsynaptic Potential) depolarizes the postsynaptic membrane (Na⁺ flows in), moving it TOWARD threshold and increasing the probability of an action potential."},
+  {c:"Transmission",q:"Which neurotransmitter is primarily associated with Parkinson's disease?",o:["Serotonin","Acetylcholine","GABA","Dopamine"],a:3,e:"Parkinson's involves loss of dopamine-producing neurons in the substantia nigra. Decreased dopamine disrupts basal ganglia circuits controlling smooth movement."},
+  {c:"Transmission",q:"Acetylcholinesterase (AChE) functions to:",o:["Synthesize acetylcholine","Release acetylcholine from vesicles","Break down acetylcholine in the synaptic cleft","Transport Na⁺ across the membrane"],a:2,e:"AChE is the enzyme in the synaptic cleft that rapidly hydrolyzes ACh into choline + acetate, terminating the signal. Inhibiting AChE (as nerve agents do) causes prolonged muscle stimulation."},
+  {c:"Transmission",q:"GABA is the brain's most common:",o:["Excitatory neurotransmitter","Pain signal molecule","Inhibitory neurotransmitter","Receptor protein"],a:2,e:"GABA (gamma-aminobutyric acid) is the most common inhibitory neurotransmitter in the CNS. It hyperpolarizes neurons. Reduced GABA activity → seizures and anxiety."},
+  {c:"Brain",q:"Which brain region acts as the brain's 'relay station,' routing almost all sensory information to the cortex?",o:["Hypothalamus","Cerebellum","Thalamus","Medulla oblongata"],a:2,e:"The thalamus processes and relays all sensory signals except smell to the appropriate areas of the cerebral cortex. It is also involved in consciousness and arousal."},
+  {c:"Brain",q:"The hypothalamus is best described as the body's:",o:["Relay station for sensory signals","Master regulator of homeostasis","Center for voluntary movement","Primary site of memory storage"],a:1,e:"The hypothalamus regulates body temperature, hunger, thirst, sleep-wake cycles, water balance (via ADH), and controls the pituitary gland — making it the master homeostasis center."},
+  {c:"Brain",q:"Which brainstem region controls heart rate, blood pressure, and breathing rhythm?",o:["Midbrain","Pons","Cerebellum","Medulla oblongata"],a:3,e:"The medulla oblongata contains vital autonomic control centers: cardiac center, vasomotor center, and the respiratory rhythm center. Damage is life-threatening."},
+  {c:"Brain",q:"Damage to the cerebellum primarily causes:",o:["Loss of vision","Inability to form memories","Uncoordinated movement (ataxia) and loss of balance","Loss of speech comprehension"],a:2,e:"The cerebellum coordinates smooth, precise voluntary movements and maintains balance. Damage causes ataxia (staggering gait), intention tremor, and dysmetria (missing targets)."},
+  {c:"Brain",q:"Broca's area is located in the _____ lobe and controls _____:",o:["Temporal; hearing","Parietal; touch sensation","Occipital; vision","Frontal; speech production"],a:3,e:"Broca's area is in the frontal lobe (usually left hemisphere). It controls motor aspects of speech production. Damage causes Broca's aphasia: choppy, effortful speech but intact comprehension."},
+  {c:"Brain",q:"The hippocampus is primarily associated with:",o:["Voluntary motor control","Regulation of heart rate","Converting short-term memory to long-term memory","Processing visual information"],a:2,e:"The hippocampus (limbic system, temporal lobe) converts short-term (working) memory into long-term memory. It is damaged early in Alzheimer's disease, causing the characteristic memory loss."},
+  {c:"Brain",q:"The primary somatosensory cortex (touch, pain, temperature) is located in the:",o:["Frontal lobe","Parietal lobe","Temporal lobe","Occipital lobe"],a:1,e:"The primary somatosensory cortex occupies the postcentral gyrus in the parietal lobe. It receives and processes sensory information from the body surface and is mapped as a 'sensory homunculus.'"},
+  {c:"Brain Protection",q:"The innermost meningeal layer that closely adheres to brain and spinal cord surfaces is the:",o:["Dura mater","Arachnoid mater","Pia mater","Periosteum"],a:2,e:"The pia mater ('tender mother') is the delicate innermost meningeal layer that follows every gyrus and sulcus of the brain surface. The CSF-filled subarachnoid space lies between it and the arachnoid."},
+  {c:"Brain Protection",q:"Cerebrospinal fluid (CSF) is produced by:",o:["Astrocytes in the cortex","Ependymal cells of the choroid plexus","Schwann cells","The dura mater"],a:1,e:"CSF is produced by specialized ependymal cells in the choroid plexus (~500 mL/day). It cushions the CNS, provides buoyancy, and removes metabolic waste."},
+  {c:"Spinal Cord",q:"The dorsal root of a spinal nerve contains exclusively:",o:["Motor (efferent) axons","Mixed sensory and motor axons","Sensory (afferent) axons","Autonomic preganglionic axons"],a:2,e:"The dorsal (posterior) root contains ONLY sensory (afferent) axons carrying signals INTO the spinal cord. Cell bodies of these neurons are in the dorsal root ganglion."},
+  {c:"Spinal Cord",q:"The corticospinal (pyramidal) tract crosses (decussates) at the:",o:["Thalamus","Pons","Medulla oblongata","Spinal cord L1"],a:2,e:"Most corticospinal tract fibers decussate (cross to the opposite side) at the medullary pyramids. This is why the LEFT cortex controls the RIGHT side of the body."},
+  {c:"Spinal Cord",q:"In the spinal cord, cell bodies of motor neurons are located in the:",o:["Dorsal horn of gray matter","White matter","Lateral funiculus","Ventral horn of gray matter"],a:3,e:"Motor neuron cell bodies (lower motor neurons) are in the ventral (anterior) horn of the spinal cord's gray matter. Their axons exit via the ventral root."},
+  {c:"Reflexes",q:"The knee-jerk reflex is a _____ reflex testing spinal segment(s) _____:",o:["Polysynaptic; L1–L2","Monosynaptic (stretch); L3–L4","Monosynaptic; C5–C6","Polysynaptic; S1–S2"],a:1,e:"The patellar (knee-jerk) reflex is a monosynaptic stretch reflex. One synapse occurs between Ia afferent (sensory) and alpha motor neuron. Tests L3–L4 spinal segments. Absent in lower MN disease."},
+  {c:"Reflexes",q:"The correct order of a spinal reflex arc is:",o:["Motor neuron → receptor → sensory neuron → integration center → effector","Receptor → sensory neuron → integration center → motor neuron → effector","Effector → receptor → integration center → sensory neuron → motor neuron","Integration center → receptor → sensory neuron → motor neuron → effector"],a:1,e:"Reflex arc: Receptor (detects stimulus) → Sensory neuron → Integration center (spinal cord) → Motor neuron → Effector (muscle/gland). This pathway bypasses conscious brain processing."},
+  {c:"Reflexes",q:"A positive Babinski sign (toes fan upward when plantar surface is stroked) in an adult indicates:",o:["Normal adult neurological function","Lower motor neuron disease","Upper motor neuron (corticospinal) damage","A healthy stretch reflex"],a:2,e:"In adults, the Babinski sign (upward toe fanning) indicates damage to the upper motor neuron (corticospinal tract). Normal in infants under 12–18 months because the tract is not yet fully myelinated."},
+  {c:"ANS",q:"The sympathetic nervous system originates from which spinal cord levels?",o:["Cervical (C1–C8)","Thoracolumbar (T1–L2)","Sacral (S2–S4)","Lumbar (L1–L5)"],a:1,e:"Sympathetic preganglionic neurons originate in the lateral horn of thoracic (T1–T12) and upper lumbar (L1–L2) spinal cord — hence 'thoracolumbar outflow.'"},
+  {c:"ANS",q:"Parasympathetic postganglionic neurons release which neurotransmitter?",o:["Norepinephrine","Epinephrine","Dopamine","Acetylcholine"],a:3,e:"Parasympathetic postganglionic neurons release acetylcholine (ACh) onto muscarinic receptors on target organs. BOTH sympathetic and parasympathetic preganglionic neurons also use ACh (nicotinic receptors)."},
+  {c:"ANS",q:"Which effect would sympathetic activation have on the bronchi?",o:["Bronchoconstriction (narrowing)","No effect","Bronchodilation (widening)","Mucus secretion increases"],a:2,e:"Sympathetic stimulation causes bronchodilation via β₂ adrenergic receptors — allowing more airflow during 'fight-or-flight.' This is why epinephrine (adrenaline) is used to treat anaphylaxis."},
+  {c:"ANS",q:"The vagus nerve (CN X) is the primary carrier of which ANS division?",o:["Sympathetic","Somatic motor","Parasympathetic","Enteric"],a:2,e:"The vagus nerve (CN X) provides the majority of parasympathetic innervation to thoracic and abdominal organs (heart, lungs, GI tract). 'Vagus' comes from Latin for 'wandering.'"},
+  {c:"Clinical",q:"Multiple Sclerosis is caused by:",o:["Loss of dopamine neurons in substantia nigra","Autoimmune destruction of CNS myelin (oligodendrocytes)","Autoantibodies against ACh receptors at NMJ","Death of lower motor neurons"],a:1,e:"MS involves immune-mediated demyelination in the CNS — oligodendrocytes and their myelin sheaths are attacked. This slows/blocks nerve conduction causing variable neurological deficits."},
+  {c:"Clinical",q:"Guillain-Barré Syndrome differs from MS in that it:",o:["Affects CNS myelin","Involves loss of dopamine","Affects PNS myelin (Schwann cells) and can often recover","Has no inflammatory component"],a:2,e:"Guillain-Barré attacks Schwann cells and PNS myelin, causing ascending paralysis. Unlike MS (CNS), PNS can regenerate via Schwann cell guidance tubes — most patients recover substantially."},
+  {c:"Clinical",q:"Myasthenia Gravis is characterized by:",o:["Loss of dopamine at the basal ganglia","Demyelination of the optic nerve","Autoantibodies destroying nicotinic ACh receptors at the NMJ","Excess GABA causing flaccid paralysis"],a:2,e:"In Myasthenia Gravis, autoantibodies destroy ACh receptors at the NMJ. This reduces response to ACh → progressive muscle weakness with use. Treatment: acetylcholinesterase inhibitors."},
+  {c:"Cranial Nerves",q:"Which cranial nerve has the most widespread distribution, innervating heart, lungs, and most abdominal organs?",o:["CN V — Trigeminal","CN IX — Glossopharyngeal","CN X — Vagus","CN XI — Accessory"],a:2,e:"The vagus nerve (CN X) is the most widely distributed cranial nerve. It provides parasympathetic innervation to thoracic and abdominal organs and is essential for cardiac and digestive regulation."},
+];
+
+let qi=0,qs=0,ans=false,qOrd=[...Array(Qs.length).keys()];
+function renderQ(){
+  if(qi>=Qs.length){showQResults();return;}
+  const q=Qs[qOrd[qi]];
+  document.getElementById('q-cat').textContent=q.c.toUpperCase();
+  document.getElementById('q-text').textContent=q.q;
+  const oel=document.getElementById('q-opts');oel.innerHTML='';
+  q.o.forEach((op,i)=>{
+    const b=document.createElement('button');b.className='q-opt';b.textContent=op;
+    b.onclick=()=>pickAns(i,b);oel.appendChild(b);
+  });
+  document.getElementById('q-fb').className='q-fb';document.getElementById('q-fb').textContent='';
+  document.getElementById('q-next').disabled=true;
+  const pct=(qi/Qs.length)*100;
+  document.getElementById('q-pb').style.width=pct+'%';
+  document.getElementById('q-pt').textContent=qi+' / '+Qs.length;
+  document.getElementById('q-score').textContent='Score: '+qs+' / '+qi;
+  ans=false;
+}
+function pickAns(i,btn){
+  if(ans)return;ans=true;
+  const q=Qs[qOrd[qi]];
+  document.querySelectorAll('.q-opt').forEach(o=>o.disabled=true);
+  const fb=document.getElementById('q-fb');
+  if(i===q.a){btn.classList.add('correct');fb.textContent='✓ Correct! '+q.e;fb.className='q-fb show cfb';qs++;}
+  else{btn.classList.add('wrong');document.querySelectorAll('.q-opt')[q.a].classList.add('correct');fb.textContent='✗ Incorrect. '+q.e;fb.className='q-fb show wfb';}
+  document.getElementById('q-next').disabled=false;
+  document.getElementById('q-score').textContent='Score: '+qs+' / '+(qi+1);
+}
+function nextQ(){qi++;renderQ();}
+function showQResults(){
+  const pct=Math.round((qs/Qs.length)*100);
+  const g=pct>=90?'A':pct>=80?'B':pct>=70?'C':pct>=60?'D':'F';
+  const col=pct>=80?'var(--success)':pct>=60?'var(--warning)':'var(--danger)';
+  document.getElementById('quiz-card').innerHTML=`<div class="results-screen"><div style="color:var(--muted);font-size:11px;letter-spacing:.15em;text-transform:uppercase;font-family:'DM Mono',monospace;">Quiz Complete</div><div class="res-big" style="color:${col}">${pct}%</div><div class="res-grade" style="color:${col}">Grade: ${g}</div><div class="res-lbl">${qs} correct out of ${Qs.length} questions</div><button class="btn" onclick="restartQ()">Retake Quiz</button></div>`;
+  document.getElementById('q-pb').style.width='100%';document.getElementById('q-pt').textContent=Qs.length+' / '+Qs.length;document.getElementById('q-next').style.display='none';
+}
+function restartQ(){
+  qi=0;qs=0;ans=false;
+  for(let i=qOrd.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[qOrd[i],qOrd[j]]=[qOrd[j],qOrd[i]];}
+  document.getElementById('quiz-card').innerHTML=`<div class="q-cat" id="q-cat">—</div><div class="q-text" id="q-text">—</div><div class="q-opts" id="q-opts"></div><div class="q-fb" id="q-fb"></div>`;
+  document.getElementById('q-next').style.display='';renderQ();
+}
+renderQ();
+
+// ─── AI TUTOR ───
+const SYS=`You are an expert anatomy & physiology tutor for a high school student studying Chapter 9: The Nervous System from Hole's Essentials of Human Anatomy and Physiology (High School Edition, Welsh). This is a COMPREHENSIVE test-prep session.
+
+You have deep, detailed knowledge of ALL of the following:
+
+NEURON ANATOMY: soma/perikaryon, dendrites, axon, axon hillock (trigger zone), myelin sheath, nodes of Ranvier, synaptic knobs, Nissl bodies, neurofibrils, anterograde/retrograde axonal transport.
+
+NEURON CLASSIFICATION: By structure (multipolar, bipolar, unipolar/pseudounipolar, anaxonic). By function (sensory/afferent, interneurons, motor/efferent).
+
+NEUROGLIAL CELLS: CNS — astrocytes (BBB, support), oligodendrocytes (CNS myelin), microglial cells (phagocytosis/immunity), ependymal cells (CSF production). PNS — Schwann cells (PNS myelin, regeneration), satellite cells.
+
+NERVE STRUCTURE: endoneurium, perineurium, epineurium, fascicles, ganglia vs. nuclei, tracts vs. nerves.
+
+MEMBRANE POTENTIALS: Resting potential −70 mV, Na⁺/K⁺ ATPase pump (3 Na⁺ out / 2 K⁺ in), ion distribution, graded potentials.
+
+ACTION POTENTIAL: Resting → depolarization (Na⁺ in → +30 mV) → repolarization (K⁺ out) → hyperpolarization → restoration. Threshold −55 mV. All-or-nothing. Absolute vs. relative refractory period. Saltatory conduction. Factors affecting velocity.
+
+SYNAPTIC TRANSMISSION: Steps 1–6. EPSP vs IPSP. Temporal and spatial summation. Axon hillock integration. Neuromuscular junction.
+
+NEUROTRANSMITTERS: Acetylcholine, dopamine, norepinephrine, serotonin, GABA, glutamate, endorphins, substance P — location, effect, clinical relevance, pharmacology.
+
+CNS PROTECTION: Three meninges (dura, arachnoid, pia). CSF production, circulation, functions. Blood-brain barrier formation and function. Circumventricular organs.
+
+BRAIN REGIONS: Cerebrum (4 lobes, functions, Broca's/Wernicke's, motor/somatosensory cortex, corpus callosum). Diencephalon (thalamus, hypothalamus, epithalamus/pineal). Brainstem (midbrain/substantia nigra, pons, medulla/vital centers, reticular formation/RAS). Cerebellum (coordination, ataxia). Limbic system (hippocampus, amygdala).
+
+SPINAL CORD: 31 segments, gray matter (dorsal/ventral/lateral horns), white matter (ascending/descending tracts — spinothalamic, dorsal columns, corticospinal). Dorsal/ventral roots. Dorsal root ganglion. Cauda equina. UMN vs LMN lesions.
+
+REFLEXES: 5-component reflex arc. Monosynaptic stretch reflex (patellar). Withdrawal reflex. Crossed extensor reflex. Babinski sign.
+
+CRANIAL NERVES: All 12 pairs — name, number, type (sensory/motor/mixed), and specific functions.
+
+ANS: Structural differences (sympathetic/thoracolumbar, parasympathetic/craniosacral). Preganglionic/postganglionic neurons and neurotransmitters. ACh→nicotinic (pre-ganglionic), NE→adrenergic (sympathetic post), ACh→muscarinic (parasympathetic post). Adrenergic receptor types (α₁, α₂, β₁, β₂). Complete organ-by-organ effects. Dual innervation concept.
+
+CLINICAL CONDITIONS: Multiple Sclerosis, Parkinson's disease, Alzheimer's disease, ALS, epilepsy, meningitis, Guillain-Barré syndrome, Myasthenia Gravis.
+
+Respond with clear, thorough, test-ready explanations. Use step-by-step formatting, tables, comparisons, and clinical connections where helpful. Target high school A&P level but be comprehensive.`;
+
+async function sendTutor(){
+  const inp=document.getElementById('t-input');
+  const txt=inp.value.trim();if(!txt)return;inp.value='';
+  appendMsg('user','🧑',txt);
+  const btn=document.getElementById('t-send');btn.disabled=true;
+  const tid='ty-'+Date.now();const tmsgs=document.getElementById('t-msgs');
+  const tel=document.createElement('div');tel.className='msg ai';tel.id=tid;
+  tel.innerHTML=`<div class="mavatar">🧠</div><div class="mbubble"><div class="typing-dots"><span></span><span></span><span></span></div></div>`;
+  tmsgs.appendChild(tel);tmsgs.scrollTop=tmsgs.scrollHeight;
+  try{
+    const r=await fetch('https://api.anthropic.com/v1/messages',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({model:'claude-sonnet-4-20250514',max_tokens:1000,system:SYS,messages:[{role:'user',content:txt}]})});
+    const d=await r.json();
+    const rep=d.content?.find(b=>b.type==='text')?.text||'Could not generate a response.';
+    tel.remove();appendMsg('ai','🧠',rep);
+  }catch(e){tel.remove();appendMsg('ai','🧠','Connection error. Please try again.');}
+  btn.disabled=false;
+}
+function appendMsg(role,av,txt){
+  const el=document.createElement('div');el.className='msg '+role;
+  el.innerHTML=`<div class="mavatar">${av}</div><div class="mbubble">${txt.replace(/\n/g,'<br>').replace(/\*\*(.*?)\*\*/g,'<strong>$1</strong>')}</div>`;
+  const m=document.getElementById('t-msgs');m.appendChild(el);m.scrollTop=m.scrollHeight;
+}
+function sendQ(txt){
+  document.getElementById('t-input').value=txt;
+  const tutorTab=document.querySelector('.tab-btn:nth-child(8)');
+  showTab('tutor',tutorTab);
+  sendTutor();
+}
+function handleKey(e){if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();sendTutor();}}
+</script>
+</body>
+</html>
